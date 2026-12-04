@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 2,
-  "generatedAtEpochMs": 1795944247230,
+  "catalogVersion": 3,
+  "generatedAtEpochMs": 1796403823232,
   "defaultBundledBookIds": [
     "classique",
     "tango",
@@ -14,81 +14,81 @@
       "coversPack": {
         "id": "covers_fr",
         "path": "packs/covers_fr.zip",
-        "sizeBytes": 2906438,
-        "sha256": "84d00333d930296b46178bf77dfc647c7b96ba4723fd53d52ffbf9d5b0fd7730",
-        "version": 2
+        "sizeBytes": 3072836,
+        "sha256": "d9bf0b6a3019d51260b1ffdba3a45c3295c9eb43f587b36a711217a2884e7764",
+        "version": 3
       }
     },
     "en": {
       "coversPack": {
         "id": "covers_en",
         "path": "packs/covers_en.zip",
-        "sizeBytes": 2893114,
-        "sha256": "a31eb7939613e6a4fbdb18ff9ec63c3be0a879099851154094e7ff32eb1ada56",
-        "version": 2
+        "sizeBytes": 3059874,
+        "sha256": "40f7549fc4dd0a60c92f66a34e9740eeb80b4725f106a0232849049e58828b70",
+        "version": 3
       }
     },
     "es": {
       "coversPack": {
         "id": "covers_es",
         "path": "packs/covers_es.zip",
-        "sizeBytes": 2895396,
-        "sha256": "d51b72d057536acf2ad720398cf27d0a2d92463c42f35dc947ccad27fca2c6a5",
-        "version": 2
+        "sizeBytes": 3061790,
+        "sha256": "7060d58c732df29f8dc8376dbf25bd540b48b5b8deda4a89d9d168206e808a34",
+        "version": 3
       }
     },
     "de": {
       "coversPack": {
         "id": "covers_de",
         "path": "packs/covers_de.zip",
-        "sizeBytes": 2484780,
-        "sha256": "ebf2eaa3efe107821fb0d2593a20ec39e7ae5fd66f67455759332de52dc37235",
-        "version": 2
+        "sizeBytes": 2648610,
+        "sha256": "7ea7863abc06baf45081df6e6c19cd1e6f34c15d44e16dfb9aa229a458b1d24f",
+        "version": 3
       }
     },
     "nl": {
       "coversPack": {
         "id": "covers_nl",
         "path": "packs/covers_nl.zip",
-        "sizeBytes": 2490004,
-        "sha256": "6994d5761ab05ff5573bc8333b532b82c2593ce8f48c900677e019050b21cf3b",
-        "version": 2
+        "sizeBytes": 2652466,
+        "sha256": "aa107b0477f12474bf380ed64616f3a466f9835a5f880428f8c5c5a15950a1b4",
+        "version": 3
       }
     },
     "it": {
       "coversPack": {
         "id": "covers_it",
         "path": "packs/covers_it.zip",
-        "sizeBytes": 2488056,
-        "sha256": "8ae6d0b2b6f783f07e8e60f88139e1860a799952716dd4362546c85341b56bc7",
-        "version": 2
+        "sizeBytes": 2650800,
+        "sha256": "f157558493dd4c382c5ab23296053f8bf4fdcf6ac56d3c4036725e351979b4de",
+        "version": 3
       }
     },
     "ja": {
       "coversPack": {
         "id": "covers_ja",
         "path": "packs/covers_ja.zip",
-        "sizeBytes": 2472918,
-        "sha256": "ada1fc76320db89578fe09e720f6892453ba6ccf32e5a0db58abe7be9c59a027",
-        "version": 2
+        "sizeBytes": 2634588,
+        "sha256": "185262944efde094df0d4ed9adfe706c18c0882584c6de0de429fccf27a94917",
+        "version": 3
       }
     },
     "yue": {
       "coversPack": {
         "id": "covers_yue",
         "path": "packs/covers_yue.zip",
-        "sizeBytes": 2487632,
-        "sha256": "506c540194783f598e133859e2b5ba1656d0a87a84d7d27a75218d535dab28b9",
-        "version": 2
+        "sizeBytes": 2651036,
+        "sha256": "de5273da9b57858ffb35422aae8024d01dce2156a313f859cfb1c6fcd645e777",
+        "version": 3
       }
     },
     "zh": {
       "coversPack": {
         "id": "covers_zh",
         "path": "packs/covers_zh.zip",
-        "sizeBytes": 2483072,
-        "sha256": "d534c2c82450eadd6b1d5fc72a49e60e50b8bbb3fa2f02f1f41d87672e7348c9",
-        "version": 2
+        "sizeBytes": 2645898,
+        "sha256": "7c897689d6e8f71ee5d4dd52658edf730aa8ceb2d3b43a6fd5db22d70c863588",
+        "version": 3
       }
     }
   },
@@ -614,14 +614,14 @@
           "path": "packs/android/book_classique.zip",
           "sizeBytes": 5186374,
           "sha256": "c41a5f15999d8aa99fdf66e8d31c2acff82bab80fd43d689cf3b4ef861b76ea2",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_classique",
           "path": "packs/ios/book_classique.zip",
           "sizeBytes": 4280016,
           "sha256": "041d876260e26f84026f3fabdf25d3d4f9fe2ea256b03eee104ee6827630f185",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -631,14 +631,14 @@
             "path": "packs/android/voices_fr_classique.zip",
             "sizeBytes": 557968,
             "sha256": "82c4a4433f7ebedeef478d51a2cb1b2edca43bbcaa0c76a95871f2d9809e1854",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_classique",
             "path": "packs/ios/voices_fr_classique.zip",
             "sizeBytes": 870605,
             "sha256": "7c7205469ac0dca0dab2def6b208b9cbfceec886fc0d4062c20d96994085164a",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -647,14 +647,14 @@
             "path": "packs/android/voices_en_classique.zip",
             "sizeBytes": 732100,
             "sha256": "a9572c4f169b6dc25811eea4f4f85ef0c826f786cd29ed3d8d3f369bc96e119d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_classique",
             "path": "packs/ios/voices_en_classique.zip",
             "sizeBytes": 1200313,
             "sha256": "637b6b7189e7a0beb6d3706e99a557088cc3e2563f398de9312cc9e04061dd7c",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -663,14 +663,14 @@
             "path": "packs/android/voices_es_classique.zip",
             "sizeBytes": 675320,
             "sha256": "8f13bda65c3abaa426424ddf493a5d7aeeeef7ee4a3e57d47e39fdaf9ffc165a",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_classique",
             "path": "packs/ios/voices_es_classique.zip",
             "sizeBytes": 1105992,
             "sha256": "33aed9a96a1594a9a1ee0e58a61fa4d58652939cc2d4ea27463ebd7aa396e6a9",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -679,14 +679,14 @@
             "path": "packs/android/voices_de_classique.zip",
             "sizeBytes": 733540,
             "sha256": "ca7e4196c738bf5ec36b8b8f89e49967e25564c5c4f98497d3514bddb6f18805",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_classique",
             "path": "packs/ios/voices_de_classique.zip",
             "sizeBytes": 1225322,
             "sha256": "963083b58adad2cd91249374cc45734d26a877e004cdb3a87ab0ab4dd3d27239",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -695,14 +695,14 @@
             "path": "packs/android/voices_nl_classique.zip",
             "sizeBytes": 634865,
             "sha256": "fc532d0b84b88c4cee5e2550526b38a5b9ca568083d42d4d3c6517d98e02c78c",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_classique",
             "path": "packs/ios/voices_nl_classique.zip",
             "sizeBytes": 1216498,
             "sha256": "a3ad070b5d227ae6b60295115e16a3df0bb19aca19fafc4dfa9f71bc33314a43",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -711,14 +711,14 @@
             "path": "packs/android/voices_it_classique.zip",
             "sizeBytes": 658695,
             "sha256": "b2a84c4c3e2bd98de7e36d8b9575798b6a7077197d8232be38836f616048dff3",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_classique",
             "path": "packs/ios/voices_it_classique.zip",
             "sizeBytes": 1269637,
             "sha256": "d5f564478bb2be103b9e516b74d810294cadfccbc40ff8e2fc9d21070d506c86",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -727,14 +727,14 @@
             "path": "packs/android/voices_ja_classique.zip",
             "sizeBytes": 781383,
             "sha256": "a5de85ae992cba7073a16f58f5a922f28de789270a5e98620c60d62373290e5d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_classique",
             "path": "packs/ios/voices_ja_classique.zip",
             "sizeBytes": 1310659,
             "sha256": "3ddd82e3c6f7e1942030314837df4d85fd0a7c7ce255ed6dbf88a1572c0ad84a",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -743,14 +743,14 @@
             "path": "packs/android/voices_yue_classique.zip",
             "sizeBytes": 783961,
             "sha256": "1687f7885b1fd483c76df4c08cfb4e4970489334d75cf87a75046cc8d2ddbdce",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_classique",
             "path": "packs/ios/voices_yue_classique.zip",
             "sizeBytes": 1314447,
             "sha256": "1c7972da04924059cf1e44bed1be7fc55690d1f8c0ab7620b512faf1d17a06b5",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -759,14 +759,14 @@
             "path": "packs/android/voices_zh_classique.zip",
             "sizeBytes": 741478,
             "sha256": "0977643a75a08abf06268188dd4eb306bcdc309236c2b21b93f9db6bf6cb13ad",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_classique",
             "path": "packs/ios/voices_zh_classique.zip",
             "sizeBytes": 1275600,
             "sha256": "991b496889704ff1f7b8874666aa67f44ff9f6837a4f6eedab0ed097d759d8ae",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -1292,14 +1292,14 @@
           "path": "packs/android/book_tango.zip",
           "sizeBytes": 5214404,
           "sha256": "ceaf9221215f6a51cd9a0b197f477a5e95dc9189a53cd272193e962b2fad62fc",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_tango",
           "path": "packs/ios/book_tango.zip",
           "sizeBytes": 4348148,
           "sha256": "a34c7a2a57b95e4e1d1e3ff8ff37d63a86e93cc650103dac35a2892218d67f8a",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -1309,14 +1309,14 @@
             "path": "packs/android/voices_fr_tango.zip",
             "sizeBytes": 604285,
             "sha256": "bc0a77c81ad089e2c248374023b7fdfdadb68e42b10ff16567760316dc3d47c3",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_tango",
             "path": "packs/ios/voices_fr_tango.zip",
             "sizeBytes": 963433,
             "sha256": "86fa3ee7452dd8bfa0980db487f4442ba2d4fa0ecc82d947d749531c9b3dde32",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -1325,14 +1325,14 @@
             "path": "packs/android/voices_en_tango.zip",
             "sizeBytes": 736964,
             "sha256": "442739149b60803dd89103b5336092ca2faa1db1024b6cef9202a27e1a07dd21",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_tango",
             "path": "packs/ios/voices_en_tango.zip",
             "sizeBytes": 1186835,
             "sha256": "576e2dc5290ba9e32415e38b062bc7c0356f70cddb3ebd4bb600713de1c7adc8",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -1341,14 +1341,14 @@
             "path": "packs/android/voices_es_tango.zip",
             "sizeBytes": 670982,
             "sha256": "8872e5cee0855eb44752949fdda88b5d3f2624cee1f80bca10d611b4ee6d9e4d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_tango",
             "path": "packs/ios/voices_es_tango.zip",
             "sizeBytes": 1111859,
             "sha256": "84992ef9772abce5dea0bd2b2e71060a88a0eab49baf4ccfbb4e5ed4e04ffe31",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -1357,14 +1357,14 @@
             "path": "packs/android/voices_de_tango.zip",
             "sizeBytes": 739245,
             "sha256": "2fe084bfce3b8dab1b560a48612f0afbdbd76f38b9a3620d1e5d632c69f5bf67",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_tango",
             "path": "packs/ios/voices_de_tango.zip",
             "sizeBytes": 1226924,
             "sha256": "143c522f23fb0cb0dc5e51c71f3740ebcaeb779e2ebdbcb5d7e2852820dd6ca2",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -1373,14 +1373,14 @@
             "path": "packs/android/voices_nl_tango.zip",
             "sizeBytes": 637796,
             "sha256": "e9e7caffc9590f432c2a86b47e593629f3e3ba0f09927ca9ba860db303daf5f6",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_tango",
             "path": "packs/ios/voices_nl_tango.zip",
             "sizeBytes": 1228586,
             "sha256": "6161f6c193489660c80e0ece2acace3a8c63ddf677fd2312de0cc8e4145715cd",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -1389,14 +1389,14 @@
             "path": "packs/android/voices_it_tango.zip",
             "sizeBytes": 649218,
             "sha256": "226a5affb29a7802814a95c0bc1259701efa075303617ee2af42e254654f59ab",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_tango",
             "path": "packs/ios/voices_it_tango.zip",
             "sizeBytes": 1238710,
             "sha256": "2c3cee20b2406741e6859e554aacab1588e95d3a397456090fb5fbec98d07647",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -1405,14 +1405,14 @@
             "path": "packs/android/voices_ja_tango.zip",
             "sizeBytes": 806871,
             "sha256": "06f0569f757c299202ce8ad10d3653daf5833acf8331e0f5ac15d7b8d6bee817",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_tango",
             "path": "packs/ios/voices_ja_tango.zip",
             "sizeBytes": 1327984,
             "sha256": "a4e70bec1be30b2415f852caedc9a039d5173cfee7e78baefa926d85713e0a49",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -1421,14 +1421,14 @@
             "path": "packs/android/voices_yue_tango.zip",
             "sizeBytes": 778295,
             "sha256": "f882b50421cac4c03a83f87c4e9c8c90e4661a66f8f29a5aa5939b5d48d9f150",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_tango",
             "path": "packs/ios/voices_yue_tango.zip",
             "sizeBytes": 1299747,
             "sha256": "152a7ef27ca48e96e465470e140191b1bf95bfda20da0d083df710be02380092",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -1437,14 +1437,14 @@
             "path": "packs/android/voices_zh_tango.zip",
             "sizeBytes": 769509,
             "sha256": "8c2afb29c0b48fb36bf2260f489f4851d92c98c151e2861b992182ae0e4f4398",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_tango",
             "path": "packs/ios/voices_zh_tango.zip",
             "sizeBytes": 1296189,
             "sha256": "9b42ff2d258ce6c7bc8309964f2c887c971221a017b50ef2912819493c176a5a",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -1970,14 +1970,14 @@
           "path": "packs/android/book_chinoise.zip",
           "sizeBytes": 5097169,
           "sha256": "a65d5a5ff71457be6f210a4281faa25d8e209c9158d4bbae013d9ad24a7f991a",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_chinoise",
           "path": "packs/ios/book_chinoise.zip",
           "sizeBytes": 4342043,
           "sha256": "5a00ca141bccf70a8ff9225da68b665eca92fda52c21869573e3d25c3e22fbd6",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -1987,14 +1987,14 @@
             "path": "packs/android/voices_fr_chinoise.zip",
             "sizeBytes": 621574,
             "sha256": "f99ed7e5b1c9b995efb3122f4ffb49d72032b7cee92ce76621474cadbf5f0b49",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_chinoise",
             "path": "packs/ios/voices_fr_chinoise.zip",
             "sizeBytes": 979629,
             "sha256": "d0dafa220713994f9c5979cb729f04016ab805e681e5764f85c01aa09f2a010e",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -2003,14 +2003,14 @@
             "path": "packs/android/voices_en_chinoise.zip",
             "sizeBytes": 743609,
             "sha256": "997028a6e57ab0d44b202fb613af7c0bb5ba911c09b13f5e177b53f1d9b77d90",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_chinoise",
             "path": "packs/ios/voices_en_chinoise.zip",
             "sizeBytes": 1218404,
             "sha256": "31112ebe8ae6a91a457984f8b9fe2a4b3bc2702563278938dadb3d40841c77ec",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -2019,14 +2019,14 @@
             "path": "packs/android/voices_es_chinoise.zip",
             "sizeBytes": 686691,
             "sha256": "77266e5214c89f8fabe88b14262ce00bb211834c936bbf3bbf5a822042bbd95e",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_chinoise",
             "path": "packs/ios/voices_es_chinoise.zip",
             "sizeBytes": 1123835,
             "sha256": "530360997055e79e9c34178056bfaef091fdbba6ac016021417414876fb5959e",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -2035,14 +2035,14 @@
             "path": "packs/android/voices_de_chinoise.zip",
             "sizeBytes": 752938,
             "sha256": "6a1c16d012aa01b4ad72b01378f5e1121d74e4fc6e82c6250c5b48c2e566ae6a",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_chinoise",
             "path": "packs/ios/voices_de_chinoise.zip",
             "sizeBytes": 1257882,
             "sha256": "878760c9df14c18b8bdd696dbcc50a332312a88fb14db17c4ba36be731719009",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -2051,14 +2051,14 @@
             "path": "packs/android/voices_nl_chinoise.zip",
             "sizeBytes": 641153,
             "sha256": "e93fbe72b5bc72b5e3993aeefd9ede019572a16d1f25f59d129bf9e8b9f8e527",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_chinoise",
             "path": "packs/ios/voices_nl_chinoise.zip",
             "sizeBytes": 1211956,
             "sha256": "b32ced7eb6155ae6b44a5917b38d558d5884ea0745fd29e07f9b4db79bfb3c3b",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -2067,14 +2067,14 @@
             "path": "packs/android/voices_it_chinoise.zip",
             "sizeBytes": 653993,
             "sha256": "2de0388b4f58b5f1a5c93ec5db69941de46a17eedc47a155623d056b97aaff14",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_chinoise",
             "path": "packs/ios/voices_it_chinoise.zip",
             "sizeBytes": 1244955,
             "sha256": "566ad2fa3c2ce3d54bc6c710fed6e84cac22f1214b977c165e9e732e4bab7d8e",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -2083,14 +2083,14 @@
             "path": "packs/android/voices_ja_chinoise.zip",
             "sizeBytes": 800858,
             "sha256": "a16cbf34c494baba69a2b9f98c2e817de0407968b283ec2ffd51246220a0d6c1",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_chinoise",
             "path": "packs/ios/voices_ja_chinoise.zip",
             "sizeBytes": 1326045,
             "sha256": "ecff313b7ca62ee88ee853efe80e2c9607a0fb80d1657f248b73e90f4fc0e651",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -2099,14 +2099,14 @@
             "path": "packs/android/voices_yue_chinoise.zip",
             "sizeBytes": 759524,
             "sha256": "a891dc04e1c41237094c08ba760e882c35a18dc0a33d87c41e2a7bb4cf6cff52",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_chinoise",
             "path": "packs/ios/voices_yue_chinoise.zip",
             "sizeBytes": 1281082,
             "sha256": "214a2e57b06e5a961e96a343d81a600613229ef773e0bcf9069974df69423976",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -2115,14 +2115,14 @@
             "path": "packs/android/voices_zh_chinoise.zip",
             "sizeBytes": 756146,
             "sha256": "39f11ddbb455713af9c0b579a5519fd8d349394257d6da26eeba4a01a911c2d7",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_chinoise",
             "path": "packs/ios/voices_zh_chinoise.zip",
             "sizeBytes": 1288060,
             "sha256": "69517f31c0a756b7aa05a6325e1867322a0dd5ad203befb717ea9a30e4d61efc",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -2648,14 +2648,14 @@
           "path": "packs/android/book_arabe.zip",
           "sizeBytes": 5029498,
           "sha256": "0b0cd3039aef4ab85cd03be8278fc93c377f7a94e94274a1288cb1f70bc020eb",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_arabe",
           "path": "packs/ios/book_arabe.zip",
           "sizeBytes": 4258717,
           "sha256": "80d2b05cb93e2811dd7b95b85101260f1906addc006b67514819d4c73ea00b6a",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -2665,14 +2665,14 @@
             "path": "packs/android/voices_fr_arabe.zip",
             "sizeBytes": 609196,
             "sha256": "85fbe9ab30f98cb6326291cd4fe62ba927bec966ecafb93e4e6c3315a27bfac1",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_arabe",
             "path": "packs/ios/voices_fr_arabe.zip",
             "sizeBytes": 959885,
             "sha256": "27d1b162ca95f1ccfb0c6a7cb809fbf2924680f3ef73fa0a970c05e87893ecbf",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -2681,14 +2681,14 @@
             "path": "packs/android/voices_en_arabe.zip",
             "sizeBytes": 737068,
             "sha256": "e53224c5a3ebff1a8e14a89b14d36a8e90249eff20a8d6e4e5745d8173f295d0",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_arabe",
             "path": "packs/ios/voices_en_arabe.zip",
             "sizeBytes": 1184790,
             "sha256": "cd8e2d34055eeafe8d4b5ec53e0b1692906d8b12dec793b21dbf55e458757cf5",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -2697,14 +2697,14 @@
             "path": "packs/android/voices_es_arabe.zip",
             "sizeBytes": 667955,
             "sha256": "a6d4462da735402183e0174cd3a88637f43c384b4076c9b9af36f649320a797d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_arabe",
             "path": "packs/ios/voices_es_arabe.zip",
             "sizeBytes": 1080320,
             "sha256": "572f23a2d5319df5fa82bf48bdfe68f1e334c0bb75815733148003f64732f3d1",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -2713,14 +2713,14 @@
             "path": "packs/android/voices_de_arabe.zip",
             "sizeBytes": 727119,
             "sha256": "05d4f16f63849e10bb90f1e472e8b3eee1c3c45bf1951ddb1b2895a77db2e12d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_arabe",
             "path": "packs/ios/voices_de_arabe.zip",
             "sizeBytes": 1202400,
             "sha256": "e1d0b15e8390988550c2e0c094e4730dd1b06e92d79ccf2fd4fb38995f479a40",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -2729,14 +2729,14 @@
             "path": "packs/android/voices_nl_arabe.zip",
             "sizeBytes": 630969,
             "sha256": "244ef5c5cbee5886a5cc6645be36472f929cdcd1c65c72f59a00c9d11769a487",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_arabe",
             "path": "packs/ios/voices_nl_arabe.zip",
             "sizeBytes": 1176976,
             "sha256": "4c4f382f07f688a17bc2338699ee960000eb1ad69ee99b226eafe4751b1b0d6e",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -2745,14 +2745,14 @@
             "path": "packs/android/voices_it_arabe.zip",
             "sizeBytes": 638781,
             "sha256": "e1a097b0d8c09bcb142f6a0a0a4b5ea32370e214bd5cf912076f86a5637c2e75",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_arabe",
             "path": "packs/ios/voices_it_arabe.zip",
             "sizeBytes": 1210443,
             "sha256": "5bcaf84460053b3caf4d089f12a1a2beb3b6490a4e77303f3454aca7f74beefc",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -2761,14 +2761,14 @@
             "path": "packs/android/voices_ja_arabe.zip",
             "sizeBytes": 784404,
             "sha256": "5a1e63a18b71dfe84eef7fdc16c729cf39fbc435e3e5e7aaf70a7d9e06c1b628",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_arabe",
             "path": "packs/ios/voices_ja_arabe.zip",
             "sizeBytes": 1286068,
             "sha256": "9c20d21e1d593534ad9e503c4e2986c585d93de2a820bcc0d1bd638ee12c6b29",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -2777,14 +2777,14 @@
             "path": "packs/android/voices_yue_arabe.zip",
             "sizeBytes": 758798,
             "sha256": "9ada66e8a57886c2fd5ac3f9b79895a500dd66cab6bbc3d21243ca6fc80aa8f3",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_arabe",
             "path": "packs/ios/voices_yue_arabe.zip",
             "sizeBytes": 1254055,
             "sha256": "ef2d9a63e3c38f4e6b4da5fcbe3d866f448e44d51c169b087e0d0cdda24d15bd",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -2793,14 +2793,14 @@
             "path": "packs/android/voices_zh_arabe.zip",
             "sizeBytes": 757795,
             "sha256": "f3ef44f216137569ad46a225dc147a3c0648f4614964b3bb4e4c5a28926ad80d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_arabe",
             "path": "packs/ios/voices_zh_arabe.zip",
             "sizeBytes": 1266019,
             "sha256": "bae69b8d66a8dc1570d01888663f09111f170d494e6ad9bcff4b89c96bbe4269",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -3326,14 +3326,14 @@
           "path": "packs/android/book_espagnole.zip",
           "sizeBytes": 5055619,
           "sha256": "e37f4d12ac0e176482588e9ac52f56c8000bd52c52508de67c52a2dce14c2540",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_espagnole",
           "path": "packs/ios/book_espagnole.zip",
           "sizeBytes": 4261645,
           "sha256": "c194cb4fa98ed14cf58e017bc36351bb77dfb556b177522d43b7320d7b5b98a2",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -3343,14 +3343,14 @@
             "path": "packs/android/voices_fr_espagnole.zip",
             "sizeBytes": 618486,
             "sha256": "93ebf2a0b025379241b526af72423598eb1af30328abd7714e2c475eacf20d9f",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_espagnole",
             "path": "packs/ios/voices_fr_espagnole.zip",
             "sizeBytes": 961166,
             "sha256": "c07220c691befa25761d146cb48006b8a1a00b32a857f849a0a45af62c59e426",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -3359,14 +3359,14 @@
             "path": "packs/android/voices_en_espagnole.zip",
             "sizeBytes": 727544,
             "sha256": "4a96f991cf8fc03aefcf3f1c712f076ba0cdb2d64f7a8d75860d0e8c95f6a7d6",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_espagnole",
             "path": "packs/ios/voices_en_espagnole.zip",
             "sizeBytes": 1184101,
             "sha256": "78f6e42377b95b8e9b0fc80d519c8383d0a69c5a4d2a23bd0bcb75dc086e5e8c",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -3375,14 +3375,14 @@
             "path": "packs/android/voices_es_espagnole.zip",
             "sizeBytes": 679935,
             "sha256": "11156d48de617d3230468d8242fc6baf6e3e83f892e9a8e7d4aaf7c992043883",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_espagnole",
             "path": "packs/ios/voices_es_espagnole.zip",
             "sizeBytes": 1124521,
             "sha256": "1afa749178493bba9f50f6570378855d6fad1f5c5761a322e79247d78c2b809d",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -3391,14 +3391,14 @@
             "path": "packs/android/voices_de_espagnole.zip",
             "sizeBytes": 743075,
             "sha256": "39b357a053bbd25109f22f0fc7e84ab64caeac279c728c05e6fd89717018dd2d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_espagnole",
             "path": "packs/ios/voices_de_espagnole.zip",
             "sizeBytes": 1235480,
             "sha256": "7fc125582334e25538ef53224ee3102ae9b4e2e8b953f703a1e14009c76c937b",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -3407,14 +3407,14 @@
             "path": "packs/android/voices_nl_espagnole.zip",
             "sizeBytes": 642004,
             "sha256": "46f1f16a6672a545fd330120e6b5b28a7b5708fb959e3a28030962d0d3e4cc87",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_espagnole",
             "path": "packs/ios/voices_nl_espagnole.zip",
             "sizeBytes": 1227800,
             "sha256": "c56e8fdb0e7f31884921a2915dd8f05656369f8c34cf8bbdef7f942f87e2f0ad",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -3423,14 +3423,14 @@
             "path": "packs/android/voices_it_espagnole.zip",
             "sizeBytes": 651715,
             "sha256": "1d5dd3a4d0afa3f3e5c58db9b57fe527fd563698e91d464398ca5f279da5e738",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_espagnole",
             "path": "packs/ios/voices_it_espagnole.zip",
             "sizeBytes": 1244724,
             "sha256": "007804bd02a3d60d0e5f69257dc94291fafad453f0a772cb4083061ab2a61bed",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -3439,14 +3439,14 @@
             "path": "packs/android/voices_ja_espagnole.zip",
             "sizeBytes": 806969,
             "sha256": "5c83d5dbd015746e7a1a999227b0eb82d5c4a7b80b085c3ad9cad30dedd4c9c5",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_espagnole",
             "path": "packs/ios/voices_ja_espagnole.zip",
             "sizeBytes": 1350520,
             "sha256": "617cb642e66b1c37db758ae68de781c806b4cb8d6ddf5d175bdaf90f04438644",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -3455,14 +3455,14 @@
             "path": "packs/android/voices_yue_espagnole.zip",
             "sizeBytes": 789488,
             "sha256": "1bb59b59146589e0232724b71aac9f70312d899cb5f9afef283b4f658f719dbb",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_espagnole",
             "path": "packs/ios/voices_yue_espagnole.zip",
             "sizeBytes": 1314305,
             "sha256": "cf2b3c355021c70b96dbc6877993c9d1bd2876c0cedf30f2f3e78f0385c7008b",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -3471,14 +3471,14 @@
             "path": "packs/android/voices_zh_espagnole.zip",
             "sizeBytes": 763018,
             "sha256": "d5d39d9ca7c7b7fcf35930e43f48f9debb6e81317a41974908d1ea408490409e",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_espagnole",
             "path": "packs/ios/voices_zh_espagnole.zip",
             "sizeBytes": 1274952,
             "sha256": "2a9734743ca1fbe48b06552e5b812b27fb755271290653e8602b4eb1b524bd68",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -4004,14 +4004,14 @@
           "path": "packs/android/book_techno.zip",
           "sizeBytes": 5264775,
           "sha256": "78116ae03afb77cc459f681ffe79a981c9c0d4fae44af43b0f02415b5907be7a",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_techno",
           "path": "packs/ios/book_techno.zip",
           "sizeBytes": 4403555,
           "sha256": "b03d3e37b687ac95a122cedca1a15065cb50c61d61309dcf13274893bea1c6e1",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -4021,14 +4021,14 @@
             "path": "packs/android/voices_fr_techno.zip",
             "sizeBytes": 607137,
             "sha256": "646f0c4e3a6cf2386895dd590f9ff7db044be48957511128156ac2ea22390caf",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_techno",
             "path": "packs/ios/voices_fr_techno.zip",
             "sizeBytes": 941031,
             "sha256": "63c760129d8136ffbb152052fd9f968ab87ff4e7435ab84c51b0fff5d3d5fb3b",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -4037,14 +4037,14 @@
             "path": "packs/android/voices_en_techno.zip",
             "sizeBytes": 717621,
             "sha256": "75a277980408215b0747496c21fd0eff641f0d8ace24746338867153ba5e3713",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_techno",
             "path": "packs/ios/voices_en_techno.zip",
             "sizeBytes": 1156850,
             "sha256": "61263524c4601e4787d325ba94735446958bb4cc937b4effcd759c7d05d2df77",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -4053,14 +4053,14 @@
             "path": "packs/android/voices_es_techno.zip",
             "sizeBytes": 699483,
             "sha256": "927838ed807db29267664afd5ebff4658da5bfd7042ec1e1bf9e10418b651367",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_techno",
             "path": "packs/ios/voices_es_techno.zip",
             "sizeBytes": 1130125,
             "sha256": "bffb59fca7d861bec86a98cb33e6ab1af1e12fea48dec92e246dd8707e72e0ea",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -4069,14 +4069,14 @@
             "path": "packs/android/voices_de_techno.zip",
             "sizeBytes": 735006,
             "sha256": "754d5c51626401a0dfbb08e18a944a405563a99c664c34ade2d003bd57fa122a",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_techno",
             "path": "packs/ios/voices_de_techno.zip",
             "sizeBytes": 1238023,
             "sha256": "f56e4a6f18bbde9fb0d33612656f2301378e9832abf361272e65cf14facf20fc",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -4085,14 +4085,14 @@
             "path": "packs/android/voices_nl_techno.zip",
             "sizeBytes": 642994,
             "sha256": "9e21d3bded3a5e81dc4eaa56fd5cb6e92125403d0978d3ee2a211dd76fc7d8fe",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_techno",
             "path": "packs/ios/voices_nl_techno.zip",
             "sizeBytes": 1217887,
             "sha256": "490cb1a5f2ff934b4e1e64f0d2552d28d66193fc1a1ff87e72e39f9ffed5e644",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -4101,14 +4101,14 @@
             "path": "packs/android/voices_it_techno.zip",
             "sizeBytes": 623429,
             "sha256": "235f20a511741c47cc28a81bfd32987ec9f51e35a7aea589a2ebae05b59481ff",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_techno",
             "path": "packs/ios/voices_it_techno.zip",
             "sizeBytes": 1180155,
             "sha256": "6803608e99da6ce3f7a269da19a312dcbeb068d76032e623f0ef6a2a4a8622fb",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -4117,14 +4117,14 @@
             "path": "packs/android/voices_ja_techno.zip",
             "sizeBytes": 764295,
             "sha256": "1580f13045cfc4b56ba0a645a106599f21505ed99a89542b127f3b6da1ab8da1",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_techno",
             "path": "packs/ios/voices_ja_techno.zip",
             "sizeBytes": 1301586,
             "sha256": "ad06e48aec4d27c7fe76d7ac29bf685193915e0358253bc67da7d8588b8facc6",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -4133,14 +4133,14 @@
             "path": "packs/android/voices_yue_techno.zip",
             "sizeBytes": 783718,
             "sha256": "112b983133d7145b36dffaf4995b9e6f1895aaae1b50fbc5f46be0b5d7728ed7",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_techno",
             "path": "packs/ios/voices_yue_techno.zip",
             "sizeBytes": 1309776,
             "sha256": "75392b2e3dd85df3a7cfc6db1d6ee17ed728f8bc60abbe4622fae8e42de5e4b9",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -4149,14 +4149,14 @@
             "path": "packs/android/voices_zh_techno.zip",
             "sizeBytes": 737200,
             "sha256": "38fdf61097a4edfb6259b0840c9a2996fba4159ecb3bc24c3b8ebe5c7a858945",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_techno",
             "path": "packs/ios/voices_zh_techno.zip",
             "sizeBytes": 1253643,
             "sha256": "d0facd83f38bd3df926abbf6d95ff31ef10de58c22fb1e3ecfc726720069671f",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -4682,14 +4682,14 @@
           "path": "packs/android/book_hiphop.zip",
           "sizeBytes": 5191291,
           "sha256": "3d6987e2c4be3b37189d11a6e7149010dfa575577d09827ad9d4189533e49eff",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_hiphop",
           "path": "packs/ios/book_hiphop.zip",
           "sizeBytes": 4537335,
           "sha256": "a12cbc1a5d9f19ffcd23e3d32ec64e4cf17c2cc7f96087077b4136e563bfef11",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -4699,14 +4699,14 @@
             "path": "packs/android/voices_fr_hiphop.zip",
             "sizeBytes": 589405,
             "sha256": "cb39eea93299407fd21062d1c8fcd503eb166c73a956595e8b8541e704f61dc0",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_hiphop",
             "path": "packs/ios/voices_fr_hiphop.zip",
             "sizeBytes": 931488,
             "sha256": "0743dd693cd047911093dbb78ef32411b49356fba9ec5aa8b2ec7dc302f8acfe",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -4715,14 +4715,14 @@
             "path": "packs/android/voices_en_hiphop.zip",
             "sizeBytes": 744846,
             "sha256": "6ac00681718c4d3db186fe3dec278dbc98ef19e7a4fe5bca97823478f383ce21",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_hiphop",
             "path": "packs/ios/voices_en_hiphop.zip",
             "sizeBytes": 1230431,
             "sha256": "da5cbbf14b43019632b2a0be0ef8e8b1f9be284c0d24246b4e4d024eb0cc4b3a",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -4731,14 +4731,14 @@
             "path": "packs/android/voices_es_hiphop.zip",
             "sizeBytes": 672666,
             "sha256": "cc6275c00e41390ea0945cfd7e8699b28fbf3cab6f8f6ff166f34aa4301c0224",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_hiphop",
             "path": "packs/ios/voices_es_hiphop.zip",
             "sizeBytes": 1096100,
             "sha256": "d88106d22408bb246dd546cbea2b4b32f747742db6d7558c2d0383df2be1422f",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -4747,14 +4747,14 @@
             "path": "packs/android/voices_de_hiphop.zip",
             "sizeBytes": 737117,
             "sha256": "3824941c8ee6e001ea40621ca315a871a586acb449ac117f6b4960245ac801d0",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_hiphop",
             "path": "packs/ios/voices_de_hiphop.zip",
             "sizeBytes": 1239442,
             "sha256": "929ba2908163c68fd800f9a6f977dee8dd559635dc7604e548f07e20d38b8a18",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -4763,14 +4763,14 @@
             "path": "packs/android/voices_nl_hiphop.zip",
             "sizeBytes": 626655,
             "sha256": "44790c1ede12b5fd1d44cebe75739c8dca970a800027c2a9edbb278cef427d68",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_hiphop",
             "path": "packs/ios/voices_nl_hiphop.zip",
             "sizeBytes": 1194454,
             "sha256": "fba55c55c7ce03c6aa48e9476726eba058dbbc585e73fc372d9374fbc7f23bbc",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -4779,14 +4779,14 @@
             "path": "packs/android/voices_it_hiphop.zip",
             "sizeBytes": 644900,
             "sha256": "112fb2ce7a7db115d6002b6c4648113eb2a0183defe0baf4c96807becdb2e3df",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_hiphop",
             "path": "packs/ios/voices_it_hiphop.zip",
             "sizeBytes": 1224734,
             "sha256": "0988b99fec02c256503643c18ce785ca9db22424c2100bfe60638170857ec8b7",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -4795,14 +4795,14 @@
             "path": "packs/android/voices_ja_hiphop.zip",
             "sizeBytes": 779529,
             "sha256": "38d5ea0f16dc2db923860cbac2dfd71489b8af5245b99bfade87a0cad6d0b9f0",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_hiphop",
             "path": "packs/ios/voices_ja_hiphop.zip",
             "sizeBytes": 1302262,
             "sha256": "0d7671034c31ab72efd608ed66b45701c024158faa2d924abda23131976189e1",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -4811,14 +4811,14 @@
             "path": "packs/android/voices_yue_hiphop.zip",
             "sizeBytes": 812179,
             "sha256": "a5c43ccff2928a53710db88da46812ff40b07074a8ab187530cc9e5d677a54f7",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_hiphop",
             "path": "packs/ios/voices_yue_hiphop.zip",
             "sizeBytes": 1353449,
             "sha256": "d4f623050c1ff4ea4eef25b786d3ecd6e335e82165f9d974d0949b3ac3ac33f4",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -4827,14 +4827,14 @@
             "path": "packs/android/voices_zh_hiphop.zip",
             "sizeBytes": 773150,
             "sha256": "9fd0368a2d8921fd7da1abfd82119c60aaa0ba64a1caf928d5b2dfb0fb1bb9ce",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_hiphop",
             "path": "packs/ios/voices_zh_hiphop.zip",
             "sizeBytes": 1325354,
             "sha256": "fd0591f4962edbd107a1c23a58cb1d384c8e7055683c84dd7bc19b1e041e46b1",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -5360,14 +5360,14 @@
           "path": "packs/android/book_americaine.zip",
           "sizeBytes": 5057073,
           "sha256": "8e04121ff3bc895d945f7d935b67d80dc9bdbe7a8ea5a750e545f56bff53a51b",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_americaine",
           "path": "packs/ios/book_americaine.zip",
           "sizeBytes": 4429695,
           "sha256": "ca9ba4ea42e43f4b05620ac39e702c0d91adfa956a5604b89ba2d6c80846fd5d",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -5377,14 +5377,14 @@
             "path": "packs/android/voices_fr_americaine.zip",
             "sizeBytes": 596375,
             "sha256": "fca35eefcb6d678987f328c7e59c7c9ac684567f2897a762a09c663986581010",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_americaine",
             "path": "packs/ios/voices_fr_americaine.zip",
             "sizeBytes": 935653,
             "sha256": "1c1a375edfd7fd3ff82d76cdf751e2c152a17ab92932570c7be4ad93171023c3",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -5393,14 +5393,14 @@
             "path": "packs/android/voices_en_americaine.zip",
             "sizeBytes": 737282,
             "sha256": "0d10718a9873f5e9352229efc1ab1b4bcf509d1e2b5e812668eb3edcce51b06c",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_americaine",
             "path": "packs/ios/voices_en_americaine.zip",
             "sizeBytes": 1196701,
             "sha256": "22f78e1bae5b96d9643318bcae931c8162389c093c358c73e6d7dbca1cb7f965",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -5409,14 +5409,14 @@
             "path": "packs/android/voices_es_americaine.zip",
             "sizeBytes": 671597,
             "sha256": "ffcec7c3de7c44876cc26e7c646b916c47dc42b0b791102021bde2fc8f30d48b",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_americaine",
             "path": "packs/ios/voices_es_americaine.zip",
             "sizeBytes": 1103769,
             "sha256": "963b4497cd689a7c4154946c343395912d74b90225b7f88500c694a7efc9c545",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -5425,14 +5425,14 @@
             "path": "packs/android/voices_de_americaine.zip",
             "sizeBytes": 748441,
             "sha256": "24158e3309d4149a9074c0397dabb50932fce936bfebcad8eccecd66abdd7a6b",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_americaine",
             "path": "packs/ios/voices_de_americaine.zip",
             "sizeBytes": 1241007,
             "sha256": "9c7d7e6354ff6527fdd1399647503d26b508b64c218c55e0c16587b696f6c56c",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -5441,14 +5441,14 @@
             "path": "packs/android/voices_nl_americaine.zip",
             "sizeBytes": 641959,
             "sha256": "d65a654dd0275be72d766d1f7af04ef13bd4fe03a3d9a5d0182bc9955951c76b",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_americaine",
             "path": "packs/ios/voices_nl_americaine.zip",
             "sizeBytes": 1237486,
             "sha256": "8e46455124f477b62e4bbf6c7431fecfc0924adc8944682157750ac05847df7f",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -5457,14 +5457,14 @@
             "path": "packs/android/voices_it_americaine.zip",
             "sizeBytes": 635001,
             "sha256": "b149c334f0dcfc5a14085ecab69ae439c045d80c679403f8c9188d40df0904c2",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_americaine",
             "path": "packs/ios/voices_it_americaine.zip",
             "sizeBytes": 1190796,
             "sha256": "b3c09a0d5bba36f73cdccda3da9eec783bda3883af153bda6d8b76337a05baed",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -5473,14 +5473,14 @@
             "path": "packs/android/voices_ja_americaine.zip",
             "sizeBytes": 803340,
             "sha256": "1a07bd598a0c115bcd2cbeb68de5821724fc9ba7e6bfed8f6732c103ac678fdf",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_americaine",
             "path": "packs/ios/voices_ja_americaine.zip",
             "sizeBytes": 1335938,
             "sha256": "9d7d89b8e0d707a36f83818b2234fef0c62b608915ddf7273a09e0134170dbeb",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -5489,14 +5489,14 @@
             "path": "packs/android/voices_yue_americaine.zip",
             "sizeBytes": 799808,
             "sha256": "0965cc1cf2fccc8b30692b93d9228f3ebcf8cdbdc5e0e48a18cb538bb20b892b",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_americaine",
             "path": "packs/ios/voices_yue_americaine.zip",
             "sizeBytes": 1333443,
             "sha256": "bdafbbfb43a3de2c5fb2498516a7409c50172416c11a929a7ca51732b3465a50",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -5505,14 +5505,14 @@
             "path": "packs/android/voices_zh_americaine.zip",
             "sizeBytes": 782003,
             "sha256": "9044336e65b7c778fd0404d1c10ad67666bf8ca361951557d0152fc5c68ee70c",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_americaine",
             "path": "packs/ios/voices_zh_americaine.zip",
             "sizeBytes": 1323932,
             "sha256": "467b76104a95e4f8e2d9d339fe3496126aa41114fafafb70f70dbf85325a70fa",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -6038,14 +6038,14 @@
           "path": "packs/android/book_moyen_age.zip",
           "sizeBytes": 4555475,
           "sha256": "0ed268f4d19ce3a89b69cfeb89286f91527c791a704ca19e73cd86a21d34fe27",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_moyen_age",
           "path": "packs/ios/book_moyen_age.zip",
           "sizeBytes": 3920045,
           "sha256": "afd13ca0814ded655458fe5b0e7205d673fc445c6d5acf2bb03fb94335b0923c",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -6055,14 +6055,14 @@
             "path": "packs/android/voices_fr_moyen_age.zip",
             "sizeBytes": 616485,
             "sha256": "26ce306c2dcccb8d6d0e010a683ecf600d46fecba6f49e529c9c1737f9861b44",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_moyen_age",
             "path": "packs/ios/voices_fr_moyen_age.zip",
             "sizeBytes": 944531,
             "sha256": "48d03c70ba33027c102e55d9ef5743469dcc66765ce41e8c9ff97895b85d95a1",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -6071,14 +6071,14 @@
             "path": "packs/android/voices_en_moyen_age.zip",
             "sizeBytes": 719988,
             "sha256": "312954f2a76da9d6be85ea3903a03052f7a0d441313524d7652c336b9ed44604",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_moyen_age",
             "path": "packs/ios/voices_en_moyen_age.zip",
             "sizeBytes": 1149215,
             "sha256": "fe5f8fbd55c71510d113a9f6fe378a49f55ae5275ac274be05102b150b964d65",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -6087,14 +6087,14 @@
             "path": "packs/android/voices_es_moyen_age.zip",
             "sizeBytes": 672291,
             "sha256": "93055393d049d756544666d162f011fd177913113124cd59492c5364be584b2e",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_moyen_age",
             "path": "packs/ios/voices_es_moyen_age.zip",
             "sizeBytes": 1089538,
             "sha256": "14f824df531c8fa7518a9adbe3da21d2c467580edd78787249acf7c6e4b5a311",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -6103,14 +6103,14 @@
             "path": "packs/android/voices_de_moyen_age.zip",
             "sizeBytes": 721537,
             "sha256": "9f1d2314cf00d7822f6792bdea1a6f35779e6dc70fe0b608fdabd412f43422f4",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_moyen_age",
             "path": "packs/ios/voices_de_moyen_age.zip",
             "sizeBytes": 1182365,
             "sha256": "c5792d1a3c79bd8a3a7ecdbe587d40a33134e88a02185361a815f4bdf3330666",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -6119,14 +6119,14 @@
             "path": "packs/android/voices_nl_moyen_age.zip",
             "sizeBytes": 624986,
             "sha256": "a6f0bf0a8f67e75de29f9c312eaf65f5e21a7633ccd2d839f65f50fa62a5a2b7",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_moyen_age",
             "path": "packs/ios/voices_nl_moyen_age.zip",
             "sizeBytes": 1148370,
             "sha256": "b33ec733cb27e83cb5b64cc30693bbd45ae17bbd7ce03f85f52717646d0b1777",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -6135,14 +6135,14 @@
             "path": "packs/android/voices_it_moyen_age.zip",
             "sizeBytes": 651678,
             "sha256": "9c9c1d4e1fb5a2c08ea97abf8aa34bbcbdf701d64716ad78e9a17a506bbef41d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_moyen_age",
             "path": "packs/ios/voices_it_moyen_age.zip",
             "sizeBytes": 1230586,
             "sha256": "bfc4280df001e22130d9a72e2a44b7f3128f88defdb8f78f924568326c338154",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -6151,14 +6151,14 @@
             "path": "packs/android/voices_ja_moyen_age.zip",
             "sizeBytes": 799516,
             "sha256": "458a74a574f638eb2de5f8e055791bf5065e0451274238d5119b4f04efcf1d31",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_moyen_age",
             "path": "packs/ios/voices_ja_moyen_age.zip",
             "sizeBytes": 1304644,
             "sha256": "099b7af86f91c451e829c59e27fbea96a05c45887704c742fd7b4b70923d0561",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -6167,14 +6167,14 @@
             "path": "packs/android/voices_yue_moyen_age.zip",
             "sizeBytes": 765274,
             "sha256": "7793a8acc87a3e8d81ee1ea4605bb1f49919993d58e00ecbadd0b2140d852ca0",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_moyen_age",
             "path": "packs/ios/voices_yue_moyen_age.zip",
             "sizeBytes": 1263658,
             "sha256": "84227494226160cc5ce3fff29c3798e04668c79723882c88eccc6bd01ca1fc5f",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -6183,14 +6183,14 @@
             "path": "packs/android/voices_zh_moyen_age.zip",
             "sizeBytes": 743186,
             "sha256": "951c60db95420922e40337f99f076932d35e19614f2d69026aaf4acee1c141b4",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_moyen_age",
             "path": "packs/ios/voices_zh_moyen_age.zip",
             "sizeBytes": 1232014,
             "sha256": "aeae907020c885fa58e41db718a8f30b10fbeaf8406a64e7d048352886cffcb4",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -6716,14 +6716,14 @@
           "path": "packs/android/book_cinema.zip",
           "sizeBytes": 4908113,
           "sha256": "8361101e0bfb5d123d21c502eb98f3fac5b6831e1d6ff8532778cb0da967fc52",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_cinema",
           "path": "packs/ios/book_cinema.zip",
           "sizeBytes": 4159002,
           "sha256": "8117fb41ae9439df12a3a56cca72f701cb02b28749f28dd65f57eec50d1789f5",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -6733,14 +6733,14 @@
             "path": "packs/android/voices_fr_cinema.zip",
             "sizeBytes": 608186,
             "sha256": "ff2397aebc53d5c528bd395838c784890b79b921d12f964bc396a7691a57d3b4",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_cinema",
             "path": "packs/ios/voices_fr_cinema.zip",
             "sizeBytes": 957849,
             "sha256": "ea9a1b54251acefb04bda71f360dcaba31604f1db46e8b7f7264ae648b27721a",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -6749,14 +6749,14 @@
             "path": "packs/android/voices_en_cinema.zip",
             "sizeBytes": 774363,
             "sha256": "d2da7d2abcad8de4611f93fcac0b55be2c614e9f141f8619fcd61101f7f2d19c",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_cinema",
             "path": "packs/ios/voices_en_cinema.zip",
             "sizeBytes": 1256156,
             "sha256": "7d3b26801356d00635cbb33f7fe3509c5cd32682983c1ded3e36cd3abbebd4c6",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -6765,14 +6765,14 @@
             "path": "packs/android/voices_es_cinema.zip",
             "sizeBytes": 702987,
             "sha256": "f55b4677c5522c151b5f10e44557b0b9786963e6fe384d427b5d81fec1beff1c",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_cinema",
             "path": "packs/ios/voices_es_cinema.zip",
             "sizeBytes": 1137977,
             "sha256": "6072c7d928603156865fd64e7eda6e9194a59d3552c5ce81156a06869f48d3ae",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -6781,14 +6781,14 @@
             "path": "packs/android/voices_de_cinema.zip",
             "sizeBytes": 774977,
             "sha256": "e7c25940191b3cadb380e0d9c851271a2c2312c356c561e16c294f1e5f09182c",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_cinema",
             "path": "packs/ios/voices_de_cinema.zip",
             "sizeBytes": 1281483,
             "sha256": "7b35e64e661d526503cf944fafae5a2b7c48d66f4550f9d9650197b00ccb5914",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -6797,14 +6797,14 @@
             "path": "packs/android/voices_nl_cinema.zip",
             "sizeBytes": 658292,
             "sha256": "10aac02b82a86448505f5ab044e527691e782373c539e20dddc63293ed8081ff",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_cinema",
             "path": "packs/ios/voices_nl_cinema.zip",
             "sizeBytes": 1242569,
             "sha256": "c49ca8b56092ca6947218d5e275e5bb5ad6cb8080ff9cde2d762087b9e726d29",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -6813,14 +6813,14 @@
             "path": "packs/android/voices_it_cinema.zip",
             "sizeBytes": 661352,
             "sha256": "24efe6648545375543d9f0461283028c7ea56461fb75f5edab29a2d526a4f502",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_cinema",
             "path": "packs/ios/voices_it_cinema.zip",
             "sizeBytes": 1259796,
             "sha256": "8b79a0c877a5fc328e1b775e014e399262fb732ad575983e89fb05b8bb12a412",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -6829,14 +6829,14 @@
             "path": "packs/android/voices_ja_cinema.zip",
             "sizeBytes": 810824,
             "sha256": "f3f052c4f9e9f024c05dee3ff3f49d47d94f4c9c4174bf3dcbae99b6cce6484f",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_cinema",
             "path": "packs/ios/voices_ja_cinema.zip",
             "sizeBytes": 1348288,
             "sha256": "1aeda1101237c15907654587b92f807c86076260289d4e569b5a4bd6de9602a8",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -6845,14 +6845,14 @@
             "path": "packs/android/voices_yue_cinema.zip",
             "sizeBytes": 805507,
             "sha256": "eee4e088bbc23dc5b3337ff2fde22ea6d819d62ffb916d459c9db6bbec18b276",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_cinema",
             "path": "packs/ios/voices_yue_cinema.zip",
             "sizeBytes": 1327946,
             "sha256": "895d39e3c32fa8cd053c4658bf079dcb7984df1107f79c63028de325e1e609fc",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -6861,14 +6861,14 @@
             "path": "packs/android/voices_zh_cinema.zip",
             "sizeBytes": 791973,
             "sha256": "7c1718ab77e5a9e971f4b7d751fa53ac8ba5f314339daa0eca775e2c981c2827",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_cinema",
             "path": "packs/ios/voices_zh_cinema.zip",
             "sizeBytes": 1336257,
             "sha256": "6f24aabcf4f58f8798e773fa07985e4303e8691037dd9fa1089f356de1d41526",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -7394,14 +7394,14 @@
           "path": "packs/android/book_noel.zip",
           "sizeBytes": 6776463,
           "sha256": "f9c4c0d0d8b2c8c7b969321c24edb8e6f60cf93e782b6eb5687e5427e6a53b42",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_noel",
           "path": "packs/ios/book_noel.zip",
           "sizeBytes": 5268155,
           "sha256": "f5883f597174413f7e20830a22c2f62f93b48cf93aee61a8b5ef09487c1f06e8",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -7411,14 +7411,14 @@
             "path": "packs/android/voices_fr_noel.zip",
             "sizeBytes": 684857,
             "sha256": "b2453e97cb7b9e2398d28099081bc3ff16b105d6deb97583cd63a0fd15ebf484",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_noel",
             "path": "packs/ios/voices_fr_noel.zip",
             "sizeBytes": 1065188,
             "sha256": "3c956c153e25e5c239df57e13825bcd60ae2c2a3bddfff56771b26b241de44a2",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -7427,14 +7427,14 @@
             "path": "packs/android/voices_en_noel.zip",
             "sizeBytes": 850108,
             "sha256": "e710a34d509443c0e223667ed8bde099da514dd8bd08ba65163d8ed813f235a6",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_noel",
             "path": "packs/ios/voices_en_noel.zip",
             "sizeBytes": 1372930,
             "sha256": "b05b75d99e171e01709d38f33c42e7ef7e48dc69b510b6199b6ae0091a0ab54b",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -7443,14 +7443,14 @@
             "path": "packs/android/voices_es_noel.zip",
             "sizeBytes": 766971,
             "sha256": "a1e04fb4c6580fe9acfa90cd697128cc6e2971c8b42a71f3558f7693601c5066",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_noel",
             "path": "packs/ios/voices_es_noel.zip",
             "sizeBytes": 1245519,
             "sha256": "46fb5d67fd81375c0b4e28e51d192cf6623af4112796808a86b32bd636d688d8",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -7459,14 +7459,14 @@
             "path": "packs/android/voices_de_noel.zip",
             "sizeBytes": 800964,
             "sha256": "e144b8ee30433427e6204fbf327faee16746b2e139ff88b61cb80e10c4a1df86",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_noel",
             "path": "packs/ios/voices_de_noel.zip",
             "sizeBytes": 1328954,
             "sha256": "aa656b71cfb1379ef95fef57b8afc4c950540ff9ac8d38887356ff431a8bbf20",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -7475,14 +7475,14 @@
             "path": "packs/android/voices_nl_noel.zip",
             "sizeBytes": 675894,
             "sha256": "52c0f4816c2fd86b949285335eb423502d5558a816f021d275506e1e644dc123",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_noel",
             "path": "packs/ios/voices_nl_noel.zip",
             "sizeBytes": 1272775,
             "sha256": "f82fdef2f8bd6e33a21fedba8a14a38cc6b423ff037f5a98c3f1631d2908ab09",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -7491,14 +7491,14 @@
             "path": "packs/android/voices_it_noel.zip",
             "sizeBytes": 704246,
             "sha256": "22eef973f9ed0874f06b1ec29b7b6f9f2a7aebbf19402bb169cecec2a57f71b5",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_noel",
             "path": "packs/ios/voices_it_noel.zip",
             "sizeBytes": 1340849,
             "sha256": "89054d232efd739029f3340db30130759155007ae66d66866fa0fcb376c16cb2",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -7507,14 +7507,14 @@
             "path": "packs/android/voices_ja_noel.zip",
             "sizeBytes": 846735,
             "sha256": "612ec3560cb6e13948f0a582367bd824bf42e0e06c802c09f592ee68ae6f88fa",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_noel",
             "path": "packs/ios/voices_ja_noel.zip",
             "sizeBytes": 1405038,
             "sha256": "57bba03b60eda3b2a17fce604a05c433957b9f05f6450e865944d33dbbb9f8f6",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -7523,14 +7523,14 @@
             "path": "packs/android/voices_yue_noel.zip",
             "sizeBytes": 896874,
             "sha256": "84ffcbfceac7786802b7812ee193f1a89466c464a5e15b484320078cc3acc122",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_noel",
             "path": "packs/ios/voices_yue_noel.zip",
             "sizeBytes": 1510382,
             "sha256": "70050f8792a925a98887d3cf8ddd350f321387a337d993068d9ac7bf5b5c4715",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -7539,14 +7539,14 @@
             "path": "packs/android/voices_zh_noel.zip",
             "sizeBytes": 864446,
             "sha256": "e89a7b5d47ed26ed7cd21e977df2bed5485a5212476a506ee0ddbf70f3a7954b",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_noel",
             "path": "packs/ios/voices_zh_noel.zip",
             "sizeBytes": 1451411,
             "sha256": "8bd943f5eb013855d03b66613b6c0408be5513abe86e11f6a72a5a6e5c757d9b",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -8072,14 +8072,14 @@
           "path": "packs/android/book_cap_martin.zip",
           "sizeBytes": 5373667,
           "sha256": "099c5e3e1b9c36c49d7976d659622785355f7fb19911e6b910564a70c65666c2",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_cap_martin",
           "path": "packs/ios/book_cap_martin.zip",
           "sizeBytes": 5801055,
           "sha256": "256a2e40c1f5c3cc65f00e92feaa49ae520f316d8f706436ab90baff859aeb91",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -8089,14 +8089,14 @@
             "path": "packs/android/voices_fr_cap_martin.zip",
             "sizeBytes": 917061,
             "sha256": "e661e041dfc9aae5bb9a2c0530f2badad33e9e27a9c872eb2d9642e80ca9bea3",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_cap_martin",
             "path": "packs/ios/voices_fr_cap_martin.zip",
             "sizeBytes": 1468752,
             "sha256": "bb8a2ff462eca71fdbfa519443cfdf6d1e66fae78b5cd3a8f8babf87f4c0d2c9",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -8105,14 +8105,14 @@
             "path": "packs/android/voices_en_cap_martin.zip",
             "sizeBytes": 1145560,
             "sha256": "e73c0c10a296efd64ac7b98768bbddec3dd42753ce437f9e7fccc573c0d4c0f5",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_cap_martin",
             "path": "packs/ios/voices_en_cap_martin.zip",
             "sizeBytes": 1874954,
             "sha256": "442c8302389229054f177a8e0816c164089d11576d26110ef4289c8d0214f25b",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -8121,14 +8121,14 @@
             "path": "packs/android/voices_es_cap_martin.zip",
             "sizeBytes": 1012200,
             "sha256": "7163276b13d28104f31e413ab672ce06a829ad06dbc69397b6e80f8598b9b0dc",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_cap_martin",
             "path": "packs/ios/voices_es_cap_martin.zip",
             "sizeBytes": 1670517,
             "sha256": "d6b93f0f04ca0e4fefe490dcb08ba6d0468ba3a8865978cec3d49d43dff735f7",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -8137,14 +8137,14 @@
             "path": "packs/android/voices_de_cap_martin.zip",
             "sizeBytes": 1069251,
             "sha256": "8c3d539d2a2b7dfd220f59e944bddb8c05ae6fd1772b2c9661ffe1474e332754",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_cap_martin",
             "path": "packs/ios/voices_de_cap_martin.zip",
             "sizeBytes": 1795173,
             "sha256": "3b8858fd2bb26acf62ff3f73240ce89e5f271cf5c6dd9b75968d7cb659c21f33",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -8153,14 +8153,14 @@
             "path": "packs/android/voices_nl_cap_martin.zip",
             "sizeBytes": 915901,
             "sha256": "654df0fa5ca0a5633728d060d399e525984ab88f5b661ad968e82ba77f29167e",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_cap_martin",
             "path": "packs/ios/voices_nl_cap_martin.zip",
             "sizeBytes": 1736292,
             "sha256": "c94ea7b591a0915258b67ee86d9ae6439b433e2e6d89200cb6dd01225c8be3af",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -8169,14 +8169,14 @@
             "path": "packs/android/voices_it_cap_martin.zip",
             "sizeBytes": 861179,
             "sha256": "afcf5f3e76b6fcd58adfabfaed6af5fc75da1524924429712a19d688c6c32950",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_cap_martin",
             "path": "packs/ios/voices_it_cap_martin.zip",
             "sizeBytes": 1632204,
             "sha256": "0ebac294531e2919f88cc3a0ba6fa07695fe34fadef00bca9c89e48220d9188f",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -8185,14 +8185,14 @@
             "path": "packs/android/voices_ja_cap_martin.zip",
             "sizeBytes": 1097273,
             "sha256": "a7fb306765ef903d46f25886d658d7347410a9bc5b664b610ff1a4713c8fb73b",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_cap_martin",
             "path": "packs/ios/voices_ja_cap_martin.zip",
             "sizeBytes": 1849038,
             "sha256": "f9675e584e25eabbcbb8d057fdeee94a37527783118225af3d67b06267aac02d",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -8201,14 +8201,14 @@
             "path": "packs/android/voices_yue_cap_martin.zip",
             "sizeBytes": 1263044,
             "sha256": "c033e0fee6f889d15bbfbf11523d270359220e32689bf5587f5266867b629b54",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_cap_martin",
             "path": "packs/ios/voices_yue_cap_martin.zip",
             "sizeBytes": 2123249,
             "sha256": "3e2d0cb39dc7554df59de174481a183d20fc644daf85dd1bf8e034985a0e5a0f",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -8217,14 +8217,14 @@
             "path": "packs/android/voices_zh_cap_martin.zip",
             "sizeBytes": 1204915,
             "sha256": "43acee66d6f34414370a796bbd052c6a3f33434b461ff1ec38ae1c42d308e407",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_cap_martin",
             "path": "packs/ios/voices_zh_cap_martin.zip",
             "sizeBytes": 2029409,
             "sha256": "2ae6543b54c235f3e62ce54e591ac7ac6336ca98385e6debf0bdfe5e6824b707",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -8750,14 +8750,14 @@
           "path": "packs/android/book_bolivie.zip",
           "sizeBytes": 6612529,
           "sha256": "346d0241216060d604ed05518d1350227aeebb1b6e33443c642c825ae3c89bc7",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_bolivie",
           "path": "packs/ios/book_bolivie.zip",
           "sizeBytes": 5899084,
           "sha256": "e302ecbf3a87b543a6b66a0da03993b6ef71a843589f6a967ed5288315d7b3cf",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -8767,14 +8767,14 @@
             "path": "packs/android/voices_fr_bolivie.zip",
             "sizeBytes": 988139,
             "sha256": "0c45948eeeb69bc5687c89eeb885325a17588fd442cf34b4e4059d72f365d33d",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_bolivie",
             "path": "packs/ios/voices_fr_bolivie.zip",
             "sizeBytes": 1559846,
             "sha256": "074247869ddd41f6b9b8bf737b5d72ac0d6b7110f871931180587babd871de3d",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -8783,14 +8783,14 @@
             "path": "packs/android/voices_en_bolivie.zip",
             "sizeBytes": 1295933,
             "sha256": "60ccb4e4858d35879b0aa74ce596cd2032602cdbb74cdf429c9eaf68447c5c21",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_bolivie",
             "path": "packs/ios/voices_en_bolivie.zip",
             "sizeBytes": 2097222,
             "sha256": "57d537a702e5d07362cced53bb8a6a1c8facf891558efb2351a41a0db832d3ea",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -8799,14 +8799,14 @@
             "path": "packs/android/voices_es_bolivie.zip",
             "sizeBytes": 1113430,
             "sha256": "00ab48beae86dba3c4a890a0537ff68b6a55a7fcc66e6f1a5b78752139403617",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_bolivie",
             "path": "packs/ios/voices_es_bolivie.zip",
             "sizeBytes": 1794129,
             "sha256": "3b683daa6c98dea353b6e5bc172abed79bb955c2358230e6dff4018f0f4d2a57",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -8815,14 +8815,14 @@
             "path": "packs/android/voices_de_bolivie.zip",
             "sizeBytes": 1194928,
             "sha256": "bd50d732784672b7af03f0753c4f6de611a1049a0d25ee0200cff6fa7b71904e",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_bolivie",
             "path": "packs/ios/voices_de_bolivie.zip",
             "sizeBytes": 1994425,
             "sha256": "4ca01e551c8108714b4e427abe2a8cdbf649621ab69f89847a18d3b90d11a8b6",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -8831,14 +8831,14 @@
             "path": "packs/android/voices_nl_bolivie.zip",
             "sizeBytes": 966768,
             "sha256": "1a248f1dd0a59a331cad4773b4dcff3750d68ad04575651cdbab531bc293debb",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_bolivie",
             "path": "packs/ios/voices_nl_bolivie.zip",
             "sizeBytes": 1815916,
             "sha256": "0d47547d41b154206a68ef3fae37aa109cf0f9f1706e4423d07b4f89e6975768",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -8847,14 +8847,14 @@
             "path": "packs/android/voices_it_bolivie.zip",
             "sizeBytes": 916816,
             "sha256": "f51eb32efb54d65985eb649965d9790943f3e309e69456a151a35ccbc0737f44",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_bolivie",
             "path": "packs/ios/voices_it_bolivie.zip",
             "sizeBytes": 1722910,
             "sha256": "ddb11473078b702bb304c0e100a647e7857431c38a5f622ab356c3c87ff93ab7",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -8863,14 +8863,14 @@
             "path": "packs/android/voices_ja_bolivie.zip",
             "sizeBytes": 1203701,
             "sha256": "c611835fd639609af3e6ffa2470036a4e2cfe1ec0a93a4d1594af9a9f329bc6b",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_bolivie",
             "path": "packs/ios/voices_ja_bolivie.zip",
             "sizeBytes": 2009215,
             "sha256": "031ffde9b9aff4cbb5078efebd6a9e862edb45ad18b2947a53e58e24db590356",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -8879,14 +8879,14 @@
             "path": "packs/android/voices_yue_bolivie.zip",
             "sizeBytes": 1365641,
             "sha256": "ec47e3a7555babe7659e2f565c9e0f39ff2106c4ec6b9d90509945932ac49b97",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_bolivie",
             "path": "packs/ios/voices_yue_bolivie.zip",
             "sizeBytes": 2285828,
             "sha256": "34810fec0493adeaf34956426371f552e9f693979c4d87ee9728de53dbeb56fd",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -8895,14 +8895,14 @@
             "path": "packs/android/voices_zh_bolivie.zip",
             "sizeBytes": 1245921,
             "sha256": "421cc0695e706f7cdeafd416eaba4eb8a089ecf7cf4b4ada7f002edb156f9d5e",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_bolivie",
             "path": "packs/ios/voices_zh_bolivie.zip",
             "sizeBytes": 2111756,
             "sha256": "3d51ab9a16bc89eafe5ba2ed2a2471da7031c227121a7a397758c853994f921e",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -9428,14 +9428,14 @@
           "path": "packs/android/book_japon.zip",
           "sizeBytes": 5902949,
           "sha256": "b3c5cb47b3c7154a45a0abb3eff244487389b774924723a019ba69b8f00fd620",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_japon",
           "path": "packs/ios/book_japon.zip",
           "sizeBytes": 5911180,
           "sha256": "dce8fc54e6118df61d7c1c5df3a9c54f39c4e1f32e29cb07d8e0137e1923cd7e",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -9445,14 +9445,14 @@
             "path": "packs/android/voices_fr_japon.zip",
             "sizeBytes": 933083,
             "sha256": "835b7aad2826a6495dfedfccc6d8f4fc7c9adc25b80cc112f271331c97ae2b09",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_japon",
             "path": "packs/ios/voices_fr_japon.zip",
             "sizeBytes": 1499129,
             "sha256": "b42db413838f2b47aa326e3b9b1e2dc7c8ee4bf4d09795f1ec7c43f01c7a171f",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -9461,14 +9461,14 @@
             "path": "packs/android/voices_en_japon.zip",
             "sizeBytes": 1236068,
             "sha256": "43ace4e6f2a1a835716beaee44316c905d50e48c199574e024b82bd611082e52",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_japon",
             "path": "packs/ios/voices_en_japon.zip",
             "sizeBytes": 2031598,
             "sha256": "ac536e22e7f8abbc6e4b52314d8f276ca2e5f32c70ba3ec67bb5512991f66887",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -9477,14 +9477,14 @@
             "path": "packs/android/voices_es_japon.zip",
             "sizeBytes": 1079044,
             "sha256": "2dd2d822794c0148ea2257a0d92fcb38050734b5f07e0a05fdf52662f837de3f",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_japon",
             "path": "packs/ios/voices_es_japon.zip",
             "sizeBytes": 1761562,
             "sha256": "b553e75685a6cae4ca28893602815f7b8dc1c7ee27ce4ae1bea579d22deda2ba",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -9493,14 +9493,14 @@
             "path": "packs/android/voices_de_japon.zip",
             "sizeBytes": 1118204,
             "sha256": "3807d3392fcfc5078cac87e4fa9b4b8a3a8e80b6296466f9fed8260e88fc3a87",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_japon",
             "path": "packs/ios/voices_de_japon.zip",
             "sizeBytes": 1864425,
             "sha256": "03403f5d7175cc7c5da5ac83351563a2653e9ad2664188db7d3f46fd1e145123",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -9509,14 +9509,14 @@
             "path": "packs/android/voices_nl_japon.zip",
             "sizeBytes": 913527,
             "sha256": "ffa92a40f391423308ad5d7afa7be62fae087ece0d4bda1e7f74768d7acdd5aa",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_japon",
             "path": "packs/ios/voices_nl_japon.zip",
             "sizeBytes": 1711712,
             "sha256": "53795e23bc6e4f8bf368831920b965cc48792593b760d32148904b390d1b5991",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -9525,14 +9525,14 @@
             "path": "packs/android/voices_it_japon.zip",
             "sizeBytes": 926509,
             "sha256": "78eb3b1ec9497f5f3d1b002629c140e4da3fb1b91f1e152cc74608c03f3a5fb8",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_japon",
             "path": "packs/ios/voices_it_japon.zip",
             "sizeBytes": 1740630,
             "sha256": "6de8e963237df8faf86a9c1e7c6661ecf8c73b0addf0b84af843a5ddb6e7da2d",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -9541,14 +9541,14 @@
             "path": "packs/android/voices_ja_japon.zip",
             "sizeBytes": 1165856,
             "sha256": "f1db6ee0881f88e0bc5423091fce5262876152e9ea6732d063e186c2f9c611f4",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_japon",
             "path": "packs/ios/voices_ja_japon.zip",
             "sizeBytes": 1927234,
             "sha256": "c11910da876b6b03e8d1882087b176b0cbc975e50aa60153ef15d43a697f8067",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -9557,14 +9557,14 @@
             "path": "packs/android/voices_yue_japon.zip",
             "sizeBytes": 1176380,
             "sha256": "4469ae0eb6f9b0141ec396398fcac461b97415d023cd3ed35c12b0c488c347c1",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_japon",
             "path": "packs/ios/voices_yue_japon.zip",
             "sizeBytes": 1944852,
             "sha256": "1eb6eba22b59391e57f9a443069efbb29aa09921f5ae5d65063e15c5483a9f8f",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -9573,14 +9573,14 @@
             "path": "packs/android/voices_zh_japon.zip",
             "sizeBytes": 1106709,
             "sha256": "e754b544b6165827d247f60f6888239d6cf4e6951c9b2dad2238a6ca451dd354",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_japon",
             "path": "packs/ios/voices_zh_japon.zip",
             "sizeBytes": 1859905,
             "sha256": "4ffa98bfdc8d54f9c75f5ed9d37d86289286e335562e826949b8e5d18c771410",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -10106,14 +10106,14 @@
           "path": "packs/android/book_pays_bas.zip",
           "sizeBytes": 4217478,
           "sha256": "39dfb581b0f1fc3ca1e37b5543fcefcc2e5e1bec17a220f54ead5b1e310859ac",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_pays_bas",
           "path": "packs/ios/book_pays_bas.zip",
           "sizeBytes": 5342009,
           "sha256": "ba91452b716b5b19e5e84214546f0c168661e71d9832150592ff4d6085aec4d4",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -10123,14 +10123,14 @@
             "path": "packs/android/voices_fr_pays_bas.zip",
             "sizeBytes": 846345,
             "sha256": "2656e79a70c73023da31c222d364624495cb57d0622f6f97464100cd2139a274",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_pays_bas",
             "path": "packs/ios/voices_fr_pays_bas.zip",
             "sizeBytes": 1540398,
             "sha256": "32e816621087a1f959af96b46b4d8d848d6c3aa950153a9afead33734108fd6c",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -10139,14 +10139,14 @@
             "path": "packs/android/voices_en_pays_bas.zip",
             "sizeBytes": 1109174,
             "sha256": "e4c9cbb3f8242736415396d54dfacab01fac8f0d0f482794a5a4fc9fa0565d17",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_pays_bas",
             "path": "packs/ios/voices_en_pays_bas.zip",
             "sizeBytes": 2082723,
             "sha256": "dcf8fd538e7841d748c784878b548d87ad67fe6f86a79669471b557e964f67d4",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -10155,14 +10155,14 @@
             "path": "packs/android/voices_es_pays_bas.zip",
             "sizeBytes": 918399,
             "sha256": "3ae168623c6a662d38adfee26ca31adc1ef0b612766bb52b6a45d951c98363b5",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_pays_bas",
             "path": "packs/ios/voices_es_pays_bas.zip",
             "sizeBytes": 1693658,
             "sha256": "9c16a4a6c83efaebe0ab3004f07cb8498a0ce49c49bd92688557d13d837d18b5",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -10171,14 +10171,14 @@
             "path": "packs/android/voices_de_pays_bas.zip",
             "sizeBytes": 997780,
             "sha256": "e82dc4e62b54c458bb202e44236c55583651b3ee68a430db84c5f43a354ba8aa",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_pays_bas",
             "path": "packs/ios/voices_de_pays_bas.zip",
             "sizeBytes": 1888389,
             "sha256": "3de7a90a110812bbd7d786817d96c2e7f37dff2b2493ccc61235161635baa4bf",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -10187,14 +10187,14 @@
             "path": "packs/android/voices_nl_pays_bas.zip",
             "sizeBytes": 953928,
             "sha256": "7b679d50869af9eec1d15a1ab708275a6c2fbd058607b2eda861ff27126e28a5",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_pays_bas",
             "path": "packs/ios/voices_nl_pays_bas.zip",
             "sizeBytes": 1813006,
             "sha256": "b3cbf55ebf8a368b87a5473855d6d609cd3b0ee8b33505d0b8338476565e9890",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -10203,14 +10203,14 @@
             "path": "packs/android/voices_it_pays_bas.zip",
             "sizeBytes": 943767,
             "sha256": "0fd9d5ab334fd11d68a00052863944c3e77ecf2093eb75fc5ea867970f85356c",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_pays_bas",
             "path": "packs/ios/voices_it_pays_bas.zip",
             "sizeBytes": 1797175,
             "sha256": "cb9ebbdd43b9198ac2e7cef084cd1adcb340026c29640f4e61e7fc69114ef549",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -10219,14 +10219,14 @@
             "path": "packs/android/voices_ja_pays_bas.zip",
             "sizeBytes": 1041654,
             "sha256": "52a7e9fa94d3f14c2e4c80e41f63002b13983a3b9b424bab434c67ae2220e618",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_pays_bas",
             "path": "packs/ios/voices_ja_pays_bas.zip",
             "sizeBytes": 1995429,
             "sha256": "597078c5ba4517190ac56d70b22cf5f1890c69d32aa809dd18c440594e069cd4",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -10235,14 +10235,14 @@
             "path": "packs/android/voices_yue_pays_bas.zip",
             "sizeBytes": 1100881,
             "sha256": "0f6cb652c2aee08a94ede0215c5473f1a0f885164b660798d99b3b6a54ab87c6",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_pays_bas",
             "path": "packs/ios/voices_yue_pays_bas.zip",
             "sizeBytes": 2067877,
             "sha256": "dc8f43bfe7a60f8c38d936be8468348e40966d070662a543c77bad81f0a14e81",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -10251,14 +10251,14 @@
             "path": "packs/android/voices_zh_pays_bas.zip",
             "sizeBytes": 1079695,
             "sha256": "c81f636d04781f74df9c96af38a5be49ceda4e37f97c22d04e9c10f135af5f26",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_pays_bas",
             "path": "packs/ios/voices_zh_pays_bas.zip",
             "sizeBytes": 2079784,
             "sha256": "76bdf44c42385fdf9478e72a812515aef90db2a4940785cbbf89c36ec21e9106",
-            "version": 2
+            "version": 3
           }
         }
       }
@@ -10784,14 +10784,14 @@
           "path": "packs/android/book_italie.zip",
           "sizeBytes": 4993161,
           "sha256": "f8aa105cee514fe124d2b14a9d76b0f0aefcc1207e3aa6ad4d9ac00b4dd72a4f",
-          "version": 2
+          "version": 3
         },
         "ios": {
           "id": "book_italie",
           "path": "packs/ios/book_italie.zip",
           "sizeBytes": 6030721,
           "sha256": "477380890d478606a30392c1178593eab2cbc686e4c99881a3de034c98fde7dd",
-          "version": 2
+          "version": 3
         }
       },
       "voicePacks": {
@@ -10801,14 +10801,14 @@
             "path": "packs/android/voices_fr_italie.zip",
             "sizeBytes": 807982,
             "sha256": "27dfbe16af651cda242215fb091bc2759416304a5344a353a6b76fded3f721b6",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_fr_italie",
             "path": "packs/ios/voices_fr_italie.zip",
             "sizeBytes": 1492531,
             "sha256": "7ea896c4fa50636aa4004984ce54e78eb701d926b0d361918d25eeb9bbd58fda",
-            "version": 2
+            "version": 3
           }
         },
         "en": {
@@ -10817,14 +10817,14 @@
             "path": "packs/android/voices_en_italie.zip",
             "sizeBytes": 1090103,
             "sha256": "c319ac0eb1f4a7be5dd016bc41f7d258da666d179ecceb866ca6f782f423d734",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_en_italie",
             "path": "packs/ios/voices_en_italie.zip",
             "sizeBytes": 2058570,
             "sha256": "a9c686ef901dc74373f9aa94919c4f80a5f4eded829bf60ca440fa9d73f45fba",
-            "version": 2
+            "version": 3
           }
         },
         "es": {
@@ -10833,14 +10833,14 @@
             "path": "packs/android/voices_es_italie.zip",
             "sizeBytes": 931770,
             "sha256": "813ef31a4258364deb6002e16e0f3fde1d301f924430bae080007f5f2d32c1d8",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_es_italie",
             "path": "packs/ios/voices_es_italie.zip",
             "sizeBytes": 1750245,
             "sha256": "224e919d9cec42c1fa024288bc2234be7f64bd4b83257b0c635a76319a3649ea",
-            "version": 2
+            "version": 3
           }
         },
         "de": {
@@ -10849,14 +10849,14 @@
             "path": "packs/android/voices_de_italie.zip",
             "sizeBytes": 976867,
             "sha256": "e1524b18b5478be92b4c784702e178865eafd93a5596b7c41b588a7251906e69",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_de_italie",
             "path": "packs/ios/voices_de_italie.zip",
             "sizeBytes": 1862226,
             "sha256": "013594bd304ca24c3c1b03408761229bc191ca64a28827a715364eab499f7f19",
-            "version": 2
+            "version": 3
           }
         },
         "nl": {
@@ -10865,14 +10865,14 @@
             "path": "packs/android/voices_nl_italie.zip",
             "sizeBytes": 981467,
             "sha256": "c6d125678a100a2fdfefc3c9e88e0475243a04467a92a607ef0223cfbdf0b71b",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_nl_italie",
             "path": "packs/ios/voices_nl_italie.zip",
             "sizeBytes": 1883575,
             "sha256": "8857d5f29ee43d8fe1690aa8b0250e9c2ec1ec2dcf263fac33cf82f7c3c45e26",
-            "version": 2
+            "version": 3
           }
         },
         "it": {
@@ -10881,14 +10881,14 @@
             "path": "packs/android/voices_it_italie.zip",
             "sizeBytes": 1039909,
             "sha256": "552e4fc9f8f90624f9c3d6b2dfb0fa2e43d9adde98859693198e71b0eb67e937",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_it_italie",
             "path": "packs/ios/voices_it_italie.zip",
             "sizeBytes": 2024995,
             "sha256": "c24041f02a9c8662b6087c5955eff76f7b33b257b7020db1f2dbb849eb389341",
-            "version": 2
+            "version": 3
           }
         },
         "ja": {
@@ -10897,14 +10897,14 @@
             "path": "packs/android/voices_ja_italie.zip",
             "sizeBytes": 1054035,
             "sha256": "1769ac5755143a9512eb523f23e063b56778d4152958971cfc046df04e7ca25f",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_ja_italie",
             "path": "packs/ios/voices_ja_italie.zip",
             "sizeBytes": 2027867,
             "sha256": "1519eb8ec9080142d45c76ce0a15e054f4950d87dab976842a15d16e6289268c",
-            "version": 2
+            "version": 3
           }
         },
         "yue": {
@@ -10913,14 +10913,14 @@
             "path": "packs/android/voices_yue_italie.zip",
             "sizeBytes": 1202633,
             "sha256": "41230679335c5d933b483d47395a132e6627afcf97e1cd0f2e49765201cd341f",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_yue_italie",
             "path": "packs/ios/voices_yue_italie.zip",
             "sizeBytes": 2285076,
             "sha256": "cf3e63a18680df583935cdbfbdf314c396b4b23738d068438cf9c0d8b15e3ef0",
-            "version": 2
+            "version": 3
           }
         },
         "zh": {
@@ -10929,14 +10929,692 @@
             "path": "packs/android/voices_zh_italie.zip",
             "sizeBytes": 1068350,
             "sha256": "e4b1b07af54a2a1882bd611a6df4cb4ed7b446653d4f385cee7cafd9a06a7f45",
-            "version": 2
+            "version": 3
           },
           "ios": {
             "id": "voices_zh_italie",
             "path": "packs/ios/voices_zh_italie.zip",
             "sizeBytes": 2051247,
             "sha256": "338ada964c0e093d347c3c81a66db1ab801f42fff4b69fc792e23974bd967f95",
-            "version": 2
+            "version": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "laponie",
+      "bookNumber": 17,
+      "isNew": true,
+      "isBundledDefault": false,
+      "accentColorHex": 4291176488,
+      "pageBackgroundHex": 4294965486,
+      "titles": {
+        "fr": "Mon Noël en Laponie",
+        "en": "My Christmas in Lapland",
+        "es": "Mi Navidad en Laponia",
+        "de": "Mein Weihnachten in Lappland",
+        "nl": "Mijn Kerst in Lapland",
+        "it": "Il Mio Natale in Lapponia",
+        "ja": "ラップランドのクリスマス",
+        "yue": "我嘅拉普蘭聖誕節",
+        "zh": "我的拉普兰圣诞节"
+      },
+      "subtitles": {
+        "fr": "10 chants de Noël en Laponie et instruments",
+        "en": "10 Lapland Christmas carols & instruments",
+        "es": "10 villancicos e instrumentos en Laponia",
+        "de": "10 Weihnachtslieder & Instrumente in Lappland",
+        "nl": "10 kerstliedjes & instrumenten in Lapland",
+        "it": "10 canti di Natale e strumenti in Lapponia",
+        "ja": "サンタの工場のクリスマス音楽と楽器 10曲",
+        "yue": "10 首拉普蘭聖誕樂曲同樂器",
+        "zh": "10 首拉普兰圣诞乐曲与乐器"
+      },
+      "coverDrawableKeys": {
+        "fr": "cover_b17",
+        "en": "cover_en_b17",
+        "es": "cover_es_b17",
+        "de": "cover_de_b17",
+        "nl": "cover_nl_b17",
+        "it": "cover_it_b17",
+        "ja": "cover_ja_b17",
+        "yue": "cover_yue_b17",
+        "zh": "cover_zh_b17"
+      },
+      "coverPreviewPaths": {
+        "fr": "covers/cover_b17.webp",
+        "en": "covers/cover_en_b17.webp",
+        "es": "covers/cover_es_b17.webp",
+        "de": "covers/cover_de_b17.webp",
+        "nl": "covers/cover_nl_b17.webp",
+        "it": "covers/cover_it_b17.webp",
+        "ja": "covers/cover_ja_b17.webp",
+        "yue": "covers/cover_yue_b17.webp",
+        "zh": "covers/cover_zh_b17.webp"
+      },
+      "pages": [
+        {
+          "id": "b17_p01",
+          "pageNumber": 1,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p01",
+          "audioRawKey": "snd_b17_p01",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "Arrivée au village enneigé du Père Noël",
+            "en": "Arrival in Santa's Snowy Village",
+            "es": "Llegada a la aldea nevada de Papá Noel",
+            "de": "Ankunft in Santas verschneitem Dorf",
+            "nl": "Aankomst in het sneeuwdorp van de Kerstman",
+            "it": "Arrivo al villaggio innevato di Babbo Natale",
+            "ja": "サンタさんの雪の村へようこそ",
+            "yue": "嚟到聖誕老人嘅白雪村莊",
+            "zh": "来到圣诞老人的白雪村庄"
+          },
+          "instruments": {
+            "fr": "Grelots, Flûte, Violon & Glockenspiel",
+            "en": "Sleigh Bells, Flute, Violin & Glockenspiel",
+            "es": "Cascabeles, Flauta, Violín y Glockenspiel",
+            "de": "Schlittenglocken, Flöte & Geige",
+            "nl": "Arrensleebellen, Fluit & Viool",
+            "it": "Sonagli, Flauto, Violino e Glockenspiel",
+            "ja": "スレイベル、フルート＆バイオリン",
+            "yue": "雪橇鈴、長笛與小提琴",
+            "zh": "雪橇铃、长笛与小提琴"
+          },
+          "stories": {
+            "fr": "« Bienvenue en Laponie ! » sourit le Père Noël près de son traîneau et du renne : Oscar secoue les grelots dorés tandis que la flûte d'argent, le violon, le glockenspiel et le cor d'harmonie jouent « Vive le vent » pour bébé Chloé !",
+            "en": "“Welcome to Lapland!” waves Santa beside his red sleigh and reindeer, while bright golden sleigh bells ring with a silver flute, warm violin, sparkling glockenspiel, and cozy French horn for Oscar and baby Chloe!",
+            "es": "«¡Bienvenidos a Laponia!», saluda Papá Noel junto a su trineo y su reno mientras Oscar agita cascabeles dorados con la flauta de plata, violín, glockenspiel y trompa para bebé Chloe.",
+            "de": "„Willkommen in Lappland!“, winkt der Weihnachtsmann neben seinem roten Schlitten und dem Rentier, während Oscar Schlittenglocken schüttelt und Silberflöte, Geige, Glockenspiel und Waldhorn für Baby Chloe klingen!",
+            "nl": "“Welkom in Lapland!” zwaait de Kerstman naast zijn rode slee en rendier terwijl Oscar gouden sleebellen schudt bij zilveren fluit, viool, klokkenspel en hoorn voor baby Chloé!",
+            "it": "«Benvenuti in Lapponia!» saluta Babbo Natale accanto alla sua slitta rossa e alla renna, mentre Oscar scuote i sonagli d'oro con flauto d'argento, violino, glockenspiel e corno francese per la piccola Chloé!",
+            "ja": "「ラップランドへようこそ！」赤いソリとトナカイの横でサンタさんが手を振り、オスカーのリンリン響くスレイベルと一緒に、銀のフルート、バイオリン、鉄琴、ホルンが赤ちゃんクロエのために奏でます！",
+            "yue": "「歡迎嚟到拉普蘭！」聖誕老人喺紅雪橇同馴鹿身邊揮手，奧斯卡搖響金色雪橇鈴，銀色長笛、小提琴、鋼片琴同法國號一齊為小克洛伊奏響！",
+            "zh": "“欢迎来到拉普兰！”圣诞老人在红雪橇和驯鹿旁微笑挥手，奥斯卡摇响金色雪橇铃，银长笛、小提琴、钢片琴和圆号一起为小克洛伊奏响！"
+          }
+        },
+        {
+          "id": "b17_p02",
+          "pageNumber": 2,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p02",
+          "audioRawKey": "snd_b17_p02",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "Sabots des rennes à la porte de Laponie",
+            "en": "Reindeer Hooves at Lapland's Gate",
+            "es": "Cascos de reno en la puerta de Laponia",
+            "de": "Rentierhufe am Tor von Lappland",
+            "nl": "Rendierhoefjes bij de poort van Lapland",
+            "it": "Zoccoli delle renne al portale di Lapponia",
+            "ja": "雪の門で鳴るトナカイのひづめ",
+            "yue": "拉普蘭大門前嘅馴鹿腳步",
+            "zh": "拉普兰大门前的驯鹿脚步"
+          },
+          "instruments": {
+            "fr": "Clarinette, Flûte & Woodblock",
+            "en": "Clarinet, Flute & Woodblock",
+            "es": "Clarinete, Flauta y Caja china",
+            "de": "Klarinette, Flöte & Holzblock",
+            "nl": "Klarinet, Fluit & Woodblock",
+            "it": "Clarinetto, Flauto e Legnetti",
+            "ja": "クラリネット、フルート＆ウッドブロック",
+            "yue": "單簧管、長笛與木魚",
+            "zh": "单簧管、长笛与木鱼"
+          },
+          "stories": {
+            "fr": "« Clic-clac, cloc ! » Dans la neige du portail, le woodblock en bois imite les sabots des rennes tandis que la clarinette boisée d'Oscar, la flûte du lapin et les cordes pincées du violon font rire bébé Chloé !",
+            "en": "“Click, click, click!” Baby Chloe taps a crisp wooden woodblock like prancing reindeer hooves while Oscar plays his smooth clarinet beside the silver flute and plucked violin strings!",
+            "es": "«¡Clic-clac, cloc!», bebé Chloe golpea la caja china de madera como los cascos de los renos sobre la nieve mientras Oscar toca el clarinete junto a la flauta y el violín punteado.",
+            "de": "„Klick-klack, klack!“, klopft Baby Chloe den hölzernen Holzblock wie fröhliche Rentierhufe im Schnee, während Oscar Klarinette mit Querflöte und gezupfter Geige spielt!",
+            "nl": "“Klik-klak, klak!” Baby Chloé tikt op het houten woodblock net als dartele rendierhoefjes in de sneeuw terwijl Oscar op zijn klarinet speelt bij dwarsfluit en geplukte viool!",
+            "it": "«Tic-tac, cloc!» La piccola Chloé suona il blocco di legno come zoccoli di renna sulla neve fresca mentre Oscar suona il clarinetto con il flauto e il violino pizzicato!",
+            "ja": "「カッカッ、コッコッ！」赤ちゃんクロエが木のウッドブロックをトナカイの足音のように鳴らし、オスカーが温かいクラリネットを、お友だちがフルートとピチカートのバイオリンを弾きます！",
+            "yue": "「嗒、嗒、嗒！」小克洛伊輕敲木頭響板扮馴鹿喺雪地跳步嘅聲，奧斯卡吹響單簧管，仲有銀長笛同撥弦小提琴好好聽！",
+            "zh": "“哒、哒、哒！”小克洛伊轻敲木块模仿驯鹿在雪地跑跳的声音，奥斯卡吹起温暖的单簧管，还有银长笛和拨弦小提琴呢！"
+          }
+        },
+        {
+          "id": "b17_p03",
+          "pageNumber": 3,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p03",
+          "audioRawKey": "snd_b17_p03",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "Guirlandes dans l'atelier des cadeaux",
+            "en": "Decorating Santa's Gift Factory",
+            "es": "Guirnaldas en la fábrica de regalos",
+            "de": "Girlanden in der Geschenkefabrik",
+            "nl": "Slingers in de cadeautjesfabriek",
+            "it": "Ghirlande nella fabbrica dei regali",
+            "ja": "おもちゃ工場のクリスマス飾り",
+            "yue": "禮物工場掛滿閃亮花環",
+            "zh": "礼物工厂挂满闪亮花环"
+          },
+          "instruments": {
+            "fr": "Harpe, Hautbois, Flûte & Tambourin",
+            "en": "Concert Harp, Oboe & Tambourine",
+            "es": "Arpa de concierto, Oboe y Pandereta",
+            "de": "Konzertharfe, Oboe & Tamburin",
+            "nl": "Concertharp, Hobo & Tamboerijn",
+            "it": "Arpa, Oboe, Flauto e Tamburello",
+            "ja": "ハープ、オーボエ＆タンバリン",
+            "yue": "豎琴、雙簧管與鈴鼓",
+            "zh": "竖琴、双簧管与铃鼓"
+          },
+          "stories": {
+            "fr": "Dans la grande fabrique en bois où les lutins suspendent guirlandes et lumières, la harpe dorée d'Oscar scintille avec le doux hautbois, la flûte, le glockenspiel et le tambourin agité par bébé Chloé !",
+            "en": "Inside Santa's warm gift factory as elves hang pine garlands and lights, Oscar plucks the golden concert harp alongside a sweet wooden oboe, silver flute, and the jingling tambourine shaken by baby Chloe!",
+            "es": "En la gran fábrica de madera donde los duendes cuelgan guirnaldas y luces, Oscar puntea el arpa dorada junto al dulce oboe, la flauta y la pandereta que agita bebé Chloe.",
+            "de": "In der warmen Holzfabrik, wo fleißige Wichtel Tannenzweige und Lichterketten aufhängen, zupft Oscar die goldene Konzertharfe zu zarter Oboe, Flöte und Baby Chloes Tamburin!",
+            "nl": "In de warme houten speelgoedfabriek waar elfjes dennenslingers en lichtjes ophangen, tokkelt Oscar de gouden harp samen met de zoete hobo, fluit en baby Chloé’s rinkelende tamboerijn!",
+            "it": "Nella grande fabbrica di legno dove gli elfi appendono luci e ghirlande, Oscar pizzica l'arpa d'oro insieme al dolce oboe, al flauto e al tamburello allegro della piccola Chloé!",
+            "ja": "小人たちが緑のリースと電飾を飾るあたたかなおもちゃ工場の中で、オスカーが金色のグランドハープを奏で、やさしいオーボエ、フルート、赤ちゃんクロエのタンバリンが明るく響きます！",
+            "yue": "喺小精靈掛起松樹花環同彩燈嘅木頭工場入面，奧斯卡撥響金色大豎琴，伴住甜美嘅雙簧管、長笛同小克洛伊搖動嘅鈴鼓！",
+            "zh": "在小精灵挂上松树花环和彩灯的木头礼物工厂里，奥斯卡拨动金色大竖琴，伴着甜美的双簧管、长笛和小克洛伊摇响的铃鼓！"
+          }
+        },
+        {
+          "id": "b17_p04",
+          "pageNumber": 4,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p04",
+          "audioRawKey": "snd_b17_p04",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "Le bureau du Père Noël et ses listes",
+            "en": "Santa's Cozy Wish-List Study",
+            "es": "El despacho acogedor de Papá Noel",
+            "de": "Santaklases gemütliches Arbeitszimmer",
+            "nl": "Het knusse kantoor van de Kerstman",
+            "it": "Lo studio accogliente di Babbo Natale",
+            "ja": "サンタさんのお手紙の部屋",
+            "yue": "聖誕老人睇願望清單嘅書房",
+            "zh": "圣诞老人看愿望清单的书房"
+          },
+          "instruments": {
+            "fr": "Célesta, Piano, Clarinette & Triangle",
+            "en": "Celesta, Piano & Silver Triangle",
+            "es": "Celesta, Piano, Clarinete y Triángulo",
+            "de": "Celesta, Klavier & Silbertriangel",
+            "nl": "Celesta, Piano & Zilveren Triangel",
+            "it": "Celesta, Pianoforte e Triangolo",
+            "ja": "チェレスタ、ピアノ＆トライアングル",
+            "yue": "鋼片琴、鋼琴與三角鐵",
+            "zh": "钢片琴、钢琴与三角铁"
+          },
+          "stories": {
+            "fr": "« Chut… le Père Noël relit les vœux de Noël ! » Le célesta cristallin et le piano d'Oscar jouent tout doux avec la clarinette du chat pendant que bébé Chloé fait tinter son triangle d'argent !",
+            "en": "“Shh… Santa is reading his golden wish list!” Twinkling bell-like notes from Oscar's celesta and piano blend softly with a warm clarinet while baby Chloe gently chimes a silvery triangle!",
+            "es": "«Shhh… ¡Papá Noel revisa su lista de deseos!», la celesta brillante y el piano suenan con dulzura junto al clarinete del gatito mientras bebé Chloe hace tintinear su triángulo de plata.",
+            "de": "„Pst… der Weihnachtsmann liest die Wunschzettel!“ Funkelnde Celesta und warmes Klavier klingen sanft zur Klarinette, während Baby Chloe ihren Silbertriangel hell erklingen lässt!",
+            "nl": "“Sst… de Kerstman leest de wensenlijst!” Fonkelende celesta en zachte piano klinken teder met de klarinet terwijl baby Chloé zilverachtig op haar triangel tikt!",
+            "it": "«Shhh… Babbo Natale legge la lista dei desideri!» La celesta cristallina e il pianoforte suonano piano col clarinetto mentre la piccola Chloé fa tintinnare il suo triangolo d'argento!",
+            "ja": "「しーっ… サンタさんがみんなの願いごとを読んでいるよ！」星のようにきらめくチェレスタとピアノ、クラリネットに合わせて、赤ちゃんクロエが銀のトライアングルをチーンと鳴らします！",
+            "yue": "「噓……聖誕老人睇緊小朋友嘅願望呀！」清脆似星光嘅鋼片琴同大鋼琴陪住單簧管柔柔地響，小克洛伊輕輕敲響銀色三角鐵！",
+            "zh": "“嘘……圣诞老人正在看大家的愿望单呢！”晶莹像星星的钢片琴和大钢琴伴着单簧管轻轻响起，小克洛伊敲响银色三角铁！"
+          }
+        },
+        {
+          "id": "b17_p05",
+          "pageNumber": 5,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p05",
+          "audioRawKey": "snd_b17_p05",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "L'établi en bois des petits jouets",
+            "en": "Elves' Wooden Toy Workbench",
+            "es": "El taller de madera de juguetes",
+            "de": "An der hölzernen Spielzeugwerkbank",
+            "nl": "De houten speelgoedwerkbank van de elfen",
+            "it": "Il banco dei giocattoli di legno",
+            "ja": "小人たちの木のおもちゃ作業台",
+            "yue": "小精靈造玩具嘅木工枱",
+            "zh": "小精灵制作玩具的木工台"
+          },
+          "instruments": {
+            "fr": "Cloches tubulaires & Clavecin",
+            "en": "Tubular Bells & Harpsichord",
+            "es": "Campanas tubulares y Clavecín",
+            "de": "Röhrenglocken & Cembalo",
+            "nl": "Buisklokken & Klavecimbel",
+            "it": "Campane tubolari e Clavicembalo",
+            "ja": "チューブラーベル＆チェンバロ",
+            "yue": "管鐘與古鍵琴",
+            "zh": "管钟与古键琴"
+          },
+          "stories": {
+            "fr": "« Ding, dong ! » Près des trains et chevaux à bascule taillés par les lutins, Oscar et l'ours frappent les hautes cloches tubulaires dorées tandis qu'un lutin joue du clavecin ancien avec violon et flûte pour bébé Chloé !",
+            "en": "“Ding, dong!” Beside painted wooden trains and rocking horses, Oscar and the bear chime tall gleaming tubular bells while a merry elf plays the crisp harpsichord with violin and flute for baby Chloe!",
+            "es": "«¡Din, don!», junto a trenes y caballitos pintados, Oscar y el oso tocan las altas campanas tubulares doradas mientras un duende toca el clavecín con violín y flauta para bebé Chloe.",
+            "de": "„Ding, dong!“, neben bemalten Holzzügen und Schaukelpferden schlagen Oscar und der Bär hohe goldene Röhrenglocken an, während ein Wichtel fröhlich Cembalo zu Geige und Flöte für Baby Chloe spielt!",
+            "nl": "“Ding, dong!” Naast beschilderde houten treintjes en hobbelpaarden slaan Oscar en de beer op hoge gouden buisklokken terwijl een elfje klavecimbel speelt met viool en fluit voor baby Chloé!",
+            "it": "«Din, don!» Accanto a trenini e cavallucci dipinti, Oscar e l'orso suonano le alte campane tubolari d'oro mentre un elfo suona il clavicembalo con violino e flauto per la piccola Chloé!",
+            "ja": "「ディン・ドン！」かわいい木のおもちゃの汽車や木馬のそばで、オスカーとクマさんが大きな金色のチューブラーベルを鳴らし、小人がチェンバロをバイオリンとフルートで奏でて赤ちゃんクロエもにっこり！",
+            "yue": "「叮——噹！」喺彩色木火車同木馬旁邊，奧斯卡同小熊敲響高高嘅金色管鐘，仲有小精靈彈古鍵琴配小提琴同長笛送俾小克洛伊！",
+            "zh": "“叮——当！”在彩绘木火车和摇木马旁，奥斯卡和小熊敲响高高的金色管钟，还有小精灵弹奏古键琴配上小提琴与长笛送给小克洛伊！"
+          }
+        },
+        {
+          "id": "b17_p06",
+          "pageNumber": 6,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p06",
+          "audioRawKey": "snd_b17_p06",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "La grande parade des jouets en cadence",
+            "en": "Factory Toy Parade March",
+            "es": "Desfile alegre de juguetes en la cinta",
+            "de": "Die lustige Spielzeugparade",
+            "nl": "De vrolijke speelgoedparade",
+            "it": "La grande parata dei giocattoli",
+            "ja": "おもちゃの楽しい行進パレード",
+            "yue": "歡樂玩具兵進行曲",
+            "zh": "欢乐玩具兵进行曲"
+          },
+          "instruments": {
+            "fr": "Tambour, Trompette, Flûte & Tuba",
+            "en": "Snare Drum, Trumpet & Tuba",
+            "es": "Tambor, Trompeta, Flauta y Tuba",
+            "de": "Kleine Trommel, Trompete & Tuba",
+            "nl": "Trommel, Trompet & Tuba",
+            "it": "Tamburo, Tromba, Flauto e Tuba",
+            "ja": "小太鼓、トランペット＆チューバ",
+            "yue": "小軍鼓、小號與大號",
+            "zh": "小军鼓、小号与大号"
+          },
+          "stories": {
+            "fr": "« Rataplan, rataplan ! » Sur le tapis roulant plein de soldats et d'oursons, Oscar bat son tambour de parade avec la trompette brillante, la flûte et le gros tuba doré devant bébé Chloé émerveillée !",
+            "en": "“Rat-a-tat!” As wooden nutcrackers and teddy bears roll down the workshop belt, Oscar beats his marching snare drum with a shining brass trumpet, silver flute, and booming golden tuba for baby Chloe!",
+            "es": "«¡Rataplán!», mientras soldaditos y ositos desfilan por la cinta de madera, Oscar redobla su tambor con trompeta brillante, flauta de plata y gran tuba dorada ante bebé Chloe.",
+            "de": "„Rattattat!“, als Holz-Nussknacker und Teddybären über das Laufband fahren, trommelt Oscar stolz zur glänzenden Trompete, Silberflöte und brummigen goldenen Tuba für Baby Chloe!",
+            "nl": "“Roffel, roffel!” Als notenkrakers en teddyberen over de band rollen, slaat Oscar trots op zijn kleine trommel naast een blinkende trompet, zilveren fluit en diepe gouden tuba voor baby Chloé!",
+            "it": "«Rataplan!» Mentre soldatini e orsetti scorrono sul nastro di legno, Oscar batte il suo tamburo insieme alla tromba d'oro, al flauto d'argento e alla grande tuba davanti alla piccola Chloé!",
+            "ja": "「トトトン！」くるみ割り人形とくまさんがベルトコンベアを行進する前で、オスカーが小太鼓をたたき、小人のトランペット、フルート、大きなチューバが赤ちゃんクロエの前で元気に鳴り響きます！",
+            "yue": "「咚咚噠！」睇住胡桃夾子同熊仔坐喺輸送帶經過，奧斯卡神氣咁打響小軍鼓，拍住金色小號、長笛同大大個低音大號俾小克洛伊聽！",
+            "zh": "“咚咚哒！”看着胡桃夹子和小熊在传送带上前进，奥斯卡神气地敲起小军鼓，和亮闪闪的小号、长笛以及低音大号一起奏给小克洛伊听！"
+          }
+        },
+        {
+          "id": "b17_p07",
+          "pageNumber": 7,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p07",
+          "audioRawKey": "snd_b17_p07",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "L'aile dorée des paquets et rubans",
+            "en": "Golden Gift-Wrapping Wing",
+            "es": "El salón dorado de lazos y regalos",
+            "de": "Die goldene Geschenk-Packhalle",
+            "nl": "De gouden inpakzaal vol strikken",
+            "it": "L'ala dorata dei fiocchi e regali",
+            "ja": "金色リボンのプレゼント工房",
+            "yue": "綁住絲帶禮物嘅金色大廳",
+            "zh": "系着丝带礼物的金色大厅"
+          },
+          "instruments": {
+            "fr": "Cor d'harmonie, Harpe & Timbales",
+            "en": "French Horn, Harp & Timpani",
+            "es": "Trompa, Arpa y Timbales",
+            "de": "Waldhorn, Harfe & Pauken",
+            "nl": "Franse Hoorn, Harp & Pauken",
+            "it": "Corno, Arpa e Timpani",
+            "ja": "フレンチホルン、ハープ＆ティンパニ",
+            "yue": "法國號、豎琴與定音鼓",
+            "zh": "圆号、竖琴与定音鼓"
+          },
+          "stories": {
+            "fr": "Autour des montagnes de cadeaux noués par les lutins, le cor d'harmonie d'Oscar chante avec la trompette, les grandes timbales en cuivre, les cloches tubulaires et la harpe dorée pincée par bébé Chloé !",
+            "en": "Surrounded by mountains of satin-ribbon presents tied by cheerful elves, Oscar blows the noble coiled French horn alongside a bright trumpet, deep copper timpani drums, and the golden harp plucked by baby Chloe!",
+            "es": "Entre montañas de regalos atados por los duendes, Oscar toca la cálida trompa junto a la trompeta, timbales de cobre y el arpa dorada que acaricia bebé Chloe.",
+            "de": "Zwischen Bergen von Geschenken mit Schleifen bläst Oscar das warme goldene Waldhorn neben Trompete, großen Kupferpauken und der Harfe, die Baby Chloe sanft zupft!",
+            "nl": "Tussen bergen cadeautjes met lintjes gestrikt door vrolijke elfen blaast Oscar de warme hoorn naast trompet, grote koperen pauken en de gouden harp waar baby Chloé op tokkelt!",
+            "it": "Tra montagne di pacchetti infiocchettati dagli elfi, Oscar suona il caldo corno francese accanto alla tromba, ai timpani di rame e all'arpa d'oro pizzicata dalla piccola Chloé!",
+            "ja": "小人たちがリボンを結ぶプレゼントの山に囲まれて、オスカーが温かいフレンチホルンを吹き、トランペットや大きな銅のティンパニと一緒に赤ちゃんクロエが金のハープをそっと弾きます！",
+            "yue": "喺小精靈綁滿大絲帶嘅禮物山中間，奧斯卡吹起溫暖嘅法國號，配住響亮小號、銅定音鼓同小克洛伊輕輕彈響嘅金色豎琴！",
+            "zh": "在小精灵系满蝴蝶结的礼物山之间，奥斯卡吹起温暖的圆号，还有小号、亮铜定音鼓和小克洛伊轻轻拨动的金色竖琴！"
+          }
+        },
+        {
+          "id": "b17_p08",
+          "pageNumber": 8,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p08",
+          "audioRawKey": "snd_b17_p08",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "Tendres carottes à l'écurie des rennes",
+            "en": "Lantern-Lit Reindeer Stables",
+            "es": "Zanahorias en el establo de los renos",
+            "de": "Möhren im Rentierstall unter Sternen",
+            "nl": "Worteltjes in de rendierstal",
+            "it": "Carote nella stalla delle renne",
+            "ja": "星降る夜のトナカイの小屋",
+            "yue": "星光馴鹿棚入面餵紅蘿蔔",
+            "zh": "星光驯鹿棚里喂胡萝卜"
+          },
+          "instruments": {
+            "fr": "Flûte, Cordes, Harpe & Célesta",
+            "en": "Flute, Violin, Harp & Celesta",
+            "es": "Flauta, Violín, Arpa y Celesta",
+            "de": "Flöte, Geige, Harfe & Celesta",
+            "nl": "Fluit, Viool, Harp & Celesta",
+            "it": "Flauto, Violino, Arpa e Celesta",
+            "ja": "フルート、弦楽、ハープ＆チェレスタ",
+            "yue": "長笛、小提琴、豎琴與鋼片琴",
+            "zh": "长笛、小提琴、竖琴与钢片琴"
+          },
+          "stories": {
+            "fr": "Sous les lanternes chaudes de l'écurie enneigée, bébé Chloé tend une carotte croquante au doux renne tandis que la flûte d'argent d'Oscar, le violon, la harpe et le célesta murmurent une chanson angélique.",
+            "en": "In the warm glow of the snowy reindeer stables, baby Chloe shares a crunchy carrot with a gentle reindeer while Oscar's silver flute, velvety violin, golden harp, and celesta weave a peaceful winter song.",
+            "es": "Bajo los cálidos faroles del establo nevado, bebé Chloe ofrece una zanahoria al dulce reno mientras la flauta de plata de Oscar, el violín, el arpa y la celesta tocan con ternura.",
+            "de": "Im warmen Laternenlicht des verschneiten Stalls reicht Baby Chloe einem sanften Rentier eine Möhre, während Oscars Silberflöte, Geige, Harfe und Celesta friedlich musizieren.",
+            "nl": "Bij het zachte lantaarnlicht van de besneeuwde stal geeft baby Chloé een wortel aan een lief rendier terwijl Oscars fluit, viool, gouden harp en celesta een dromerig liedje spelen.",
+            "it": "Sotto le calde lanterne della stalla innevata, la piccola Chloé porge una carota a una dolce renna mentre il flauto di Oscar, il violino, l'arpa e la celesta suonano con dolcezza.",
+            "ja": "あたたかなランタンが灯る雪のトナカイ小屋で、赤ちゃんクロエがトナカイさんにニンジンを差し出すと、オスカーの銀のフルートとバイオリン、ハープ、チェレスタがやさしい歌を届けます。",
+            "yue": "喺暖笠笠燈籠照住嘅雪地馴鹿棚入面，小克洛伊遞上一條香甜紅蘿蔔俾乖馴鹿，奧斯卡吹起銀長笛，小提琴、豎琴同鋼片琴好溫柔。",
+            "zh": "在暖暖灯笼照亮的雪地驯鹿棚里，小克洛伊伸出红萝卜喂温柔的驯鹿，奥斯卡的银长笛、小提琴、竖琴和钢片琴轻轻合奏。"
+          }
+        },
+        {
+          "id": "b17_p09",
+          "pageNumber": 9,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p09",
+          "audioRawKey": "snd_b17_p09",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "On charge le grand sac du Père Noël !",
+            "en": "Loading Santa's Gift Sack!",
+            "es": "¡Cargando el gran saco de Papá Noel!",
+            "de": "Santas großer Geschenkesack wird geladen!",
+            "nl": "De grote rode zak op de arrenslee!",
+            "it": "Si carica il grande sacco dei doni!",
+            "ja": "サンタの大きな袋をソリへ乗せよう！",
+            "yue": "將大大袋禮物搬上雪橇！",
+            "zh": "把大袋礼物装上雪橇！"
+          },
+          "instruments": {
+            "fr": "Trompette, Cor, Timbales & Grelots",
+            "en": "Trumpet, Horn & Sleigh Bells",
+            "es": "Trompeta, Trompa, Timbales y Cascabeles",
+            "de": "Trompete, Waldhorn & Glocken",
+            "nl": "Trompet, Hoorn & Sleebellen",
+            "it": "Tromba, Corno, Timpani e Sonagli",
+            "ja": "トランペット、ホルン＆スレイベル",
+            "yue": "小號、法國號、定音鼓與雪橇鈴",
+            "zh": "小号、圆号、定音鼓与雪橇铃"
+          },
+          "stories": {
+            "fr": "Les lutins hissent l'énorme sac rouge plein de jouets sur le traîneau ! Oscar sonne la trompette joyeuse avec le cor, les timbales et les cloches tubulaires pendant que bébé Chloé agite les grelots !",
+            "en": "Cheerful elves heave a huge crimson gift sack onto Santa's ready sleigh! Oscar sounds a triumphant brass trumpet with French horn, booming timpani, and chimes while baby Chloe shakes bright sleigh bells!",
+            "es": "¡Los duendes suben el gran saco rojo de juguetes al trineo! Oscar toca la alegre trompeta con trompa, timbales y campanas mientras bebé Chloe agita cascabeles dorados.",
+            "de": "Die Wichtel heben den prall gefüllten roten Sack auf den Schlitten! Oscar bläst freudig Trompete mit Waldhorn, Pauken und Röhrenglocken, während Baby Chloe Schlittenglocken läutet!",
+            "nl": "De elfjes tillen de volle cadeautjeszak op de slee! Oscar blaast blij op de trompet met hoorn, pauken en buisklokken terwijl baby Chloé heldere sleebellen schudt!",
+            "it": "Gli elfi sollevano il grande sacco rosso pieno di giochi sulla slitta! Oscar suona la tromba festosa con corno, timpani e campane mentre la piccola Chloé agita i sonagli!",
+            "ja": "小人たちが山盛りのプレゼント袋をソリに積み込みます！オスカーが華やかなトランペットを吹き、ホルンやティンパニ、鐘の響きの中で赤ちゃんクロエがスレイベルをリンリン鳴らします！",
+            "yue": "小精靈合力將裝滿玩具嘅紅色大布袋放上雪橇！奧斯卡開心吹響小號，伴住法國號、定音鼓同管鐘聲，小克洛伊笑住搖雪橇鈴！",
+            "zh": "小精灵们合力把装满玩具的大红袋子搬上雪橇！奥斯卡开心吹响小号，伴着圆号、定音鼓和管钟声，小克洛伊笑着摇响雪橇铃！"
+          }
+        },
+        {
+          "id": "b17_p10",
+          "pageNumber": 10,
+          "isPartyMode": false,
+          "sceneDrawableKey": "scene_b17_p10",
+          "audioRawKey": "snd_b17_p10",
+          "hotspotX": 0.82,
+          "hotspotY": 0.805,
+          "titles": {
+            "fr": "Chocolat chaud & grande symphonie de Noël !",
+            "en": "Cocoa Send-Off & Christmas Symphony!",
+            "es": "¡Chocolate caliente y sinfonía de Navidad!",
+            "de": "Heiße Schokolade & Weihnachtssinfonie!",
+            "nl": "Warme chocomel & kerstsymfonie!",
+            "it": "Cioccolata calda e sinfonia di Natale!",
+            "ja": "ココアとクリスマス大交響曲！",
+            "yue": "熱可可與聖誕大交響曲！",
+            "zh": "热可可与圣诞大交响曲！"
+          },
+          "instruments": {
+            "fr": "Grand Orchestre de Noël",
+            "en": "Full Christmas Symphony Orchestra",
+            "es": "Gran Orquesta de Navidad",
+            "de": "Großes Weihnachtsorchester",
+            "nl": "Groot Kerstsymfonieorkest",
+            "it": "Grande Orchestra di Natale",
+            "ja": "クリスマス大オーケストラ",
+            "yue": "聖誕交響大樂團",
+            "zh": "圣诞交响大乐团"
+          },
+          "stories": {
+            "fr": "Autour du grand sapin illuminé et des tasses de chocolat chaud avec le Père Noël, violon, flûte, cor d'harmonie, célesta, harpe et grelots jouent tous ensemble pour souhaiter un joyeux Noël à Oscar et bébé Chloé !",
+            "en": "Beside the glowing Lapland tree, steaming mugs of hot cocoa, Santa, and elves, violins, flutes, French horn, celesta, concert harp, and sleigh bells all unite in one joyful waltz for Oscar and baby Chloe!",
+            "es": "Junto al gran árbol iluminado y tazas de chocolate caliente con Papá Noel y los duendes, violines, flautas, trompa, celesta, arpa y cascabeles suenan juntos para Oscar y bebé Chloe.",
+            "de": "Am funkelnden Weihnachtsbaum bei heißer Schokolade mit Santa und Wichteln spielen Geigen, Flöten, Waldhorn, Celesta, Harfe und Glocken gemeinsam für Oscar und Baby Chloe!",
+            "nl": "Bij de stralende kerstboom met warme chocomel, de Kerstman en elfjes spelen viool, fluit, hoorn, celesta, harp en sleebellen samen een vrolijke kerstwals voor Oscar en baby Chloé!",
+            "it": "Accanto al grande albero illuminato tra tazze di cioccolata calda con Babbo Natale e gli elfi, violini, flauti, corno, celesta, arpa e sonagli suonano insieme per Oscar e la piccola Chloé!",
+            "ja": "大きなツリーと温かいココアのテーブルでサンタさんや小人たちと一緒に、バイオリン、フルート、ホルン、チェレスタ、ハープ、スレイベルが力を合わせてオスカーと赤ちゃんクロエにメリークリスマス！",
+            "yue": "喺閃耀聖誕樹同熱朱古力旁邊，聖誕老人同小精靈一齊慶祝，小提琴、長笛、法國號、鋼片琴、豎琴同雪橇鈴齊齊為奧斯卡同小克洛伊送上聖誕祝福！",
+            "zh": "在闪亮圣诞树和热可可旁，圣诞老人和小精灵们一起欢呼，小提琴、长笛、圆号、钢片琴、竖琴与雪橇铃一齐奏响，祝奥斯卡和小克洛伊圣诞快乐！"
+          }
+        },
+        {
+          "id": "b17_p11",
+          "pageNumber": 11,
+          "isPartyMode": true,
+          "sceneDrawableKey": "scene_b17_party",
+          "audioRawKey": "snd_b17_party",
+          "hotspotX": 0.82,
+          "hotspotY": 0.8,
+          "titles": {
+            "fr": "Mode Fiesta : Grand bal sous les aurores boréales !",
+            "en": "Party Mode: Grand Lapland Northern Lights Fiesta!",
+            "es": "Modo Fiesta: ¡Vuelo bajo las auroras boreales!",
+            "de": "Partymodus: Fest unter den Nordlichtern!",
+            "nl": "Feestmodus: Dans onder het noorderlicht!",
+            "it": "Modalità Festa: Volo sotto l'aurora boreale!",
+            "ja": "パーティーモード：オーロラの下の舞踏会！",
+            "yue": "派對模式：北極光下嘅聖誕舞會！",
+            "zh": "派对模式：北极光下的圣诞舞会！"
+          },
+          "instruments": {
+            "fr": "Mode Fiesta • 1 min",
+            "en": "Party Mode • 1 min",
+            "es": "Modo Fiesta • 1 min",
+            "de": "Partymodus • 1 Min.",
+            "nl": "Feestmodus • 1 min",
+            "it": "Modalità Festa • 1 min",
+            "ja": "パーティーモード • 1分",
+            "yue": "派對模式 • 1分鐘",
+            "zh": "派对模式 • 1分钟"
+          },
+          "stories": {
+            "fr": "Youpi, regarde le traîneau du Père Noël s'envoler sous les aurores boréales de Laponie ! Grelots, trompette, violon et grand orchestre : Oscar, bébé Chloé, les lutins et leurs amis dansent toute une minute sous les petits cœurs !",
+            "en": "Hooray, watch Santa's sleigh soar into the glowing Northern Lights of Lapland! With sleigh bells, violin, flute, brass horns, and the full orchestra, Oscar, baby Chloe, elves, and woodland friends dance for a full minute under flying little hearts!",
+            "es": "¡Yupiii, el trineo de Papá Noel despega bajo las auroras boreales de Laponia! Con cascabeles, violín, trompeta y toda la orquesta, Oscar, bebé Chloe y sus amigos bailan un minuto bajo corazoncitos.",
+            "de": "Juhu, Santas Schlitten fliegt unter den tanzenden Nordlichtern Lapplands los! Mit Schlittenglocken, Geige, Trompete und dem ganzen Orchester tanzen Oscar, Baby Chloe und ihre Freunde eine Minute unter Herzchen!",
+            "nl": "Hoera, de slee van de Kerstman vliegt het magische noorderlicht in! Met sleebellen, viool, trompet en het hele orkest dansen Oscar, baby Chloé en alle vriendjes een minuut onder hartjes!",
+            "it": "Evviva, guarda la slitta di Babbo Natale volare sotto l'aurora boreale della Lapponia! Tra sonagli, violino, tromba e tutta l'orchestra, Oscar, la piccola Chloé e gli amici ballano un minuto sotto i cuoricini!",
+            "ja": "わーい、サンタのソリがラップランドの輝くオーロラの空へ飛び立つよ！スレイベルと大オーケストラの調べにのって、オスカーと赤ちゃんクロエとお友だちがハートの下で1分間たっぷり踊るよ！",
+            "yue": "好嘢，睇下聖誕老人嘅雪橇飛上拉普蘭閃耀嘅北極光啦！伴住清脆雪橇鈴同盛大管弦樂團，奧斯卡、小克洛伊同動物朋友喺愛心下跳足一分鐘！",
+            "zh": "太棒啦，看圣诞老人的雪橇飞进拉普兰绚丽的北极光里啦！伴着清脆雪橇铃和大交响乐团，奥斯卡、小克洛伊和好朋友们在爱心下欢舞一分钟！"
+          }
+        }
+      ],
+      "mediaPack": {
+        "android": {
+          "id": "book_laponie",
+          "path": "packs/android/book_laponie.zip",
+          "sizeBytes": 7188237,
+          "sha256": "74e9f7807956446b3ff2098d39141cf041d7fa2fa0b695af378d73a858115fbd",
+          "version": 3
+        },
+        "ios": {
+          "id": "book_laponie",
+          "path": "packs/ios/book_laponie.zip",
+          "sizeBytes": 6003745,
+          "sha256": "669c8cf362a9139a9431ccc5814f02b289b6340351b150d7b00a6523bdd1ee87",
+          "version": 3
+        }
+      },
+      "voicePacks": {
+        "fr": {
+          "android": {
+            "id": "voices_fr_laponie",
+            "path": "packs/android/voices_fr_laponie.zip",
+            "sizeBytes": 1229349,
+            "sha256": "c6eddff888ee4cd3f11fda43f461882a30409a88ce83837ca66019f28dac3260",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_fr_laponie",
+            "path": "packs/ios/voices_fr_laponie.zip",
+            "sizeBytes": 2337149,
+            "sha256": "fc1bcac53e809aca6e380ada9a61957afbf74d0984a52f7b459de0483d88f522",
+            "version": 3
+          }
+        },
+        "en": {
+          "android": {
+            "id": "voices_en_laponie",
+            "path": "packs/android/voices_en_laponie.zip",
+            "sizeBytes": 1446253,
+            "sha256": "bb8a8f29b4340dc88e0a01ff1471143d8b1f4f935a342e4afc718584d4584cde",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_en_laponie",
+            "path": "packs/ios/voices_en_laponie.zip",
+            "sizeBytes": 2773090,
+            "sha256": "7ff057311ed5c0e7d956c16afbe5f8d98a74f36cc6ea7801a5e8f4f509629dc2",
+            "version": 3
+          }
+        },
+        "es": {
+          "android": {
+            "id": "voices_es_laponie",
+            "path": "packs/android/voices_es_laponie.zip",
+            "sizeBytes": 1213669,
+            "sha256": "2e21d90bb2735d493d8db1ec7d5effe49d7fab8e2ccb62906c55eca6728daad6",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_es_laponie",
+            "path": "packs/ios/voices_es_laponie.zip",
+            "sizeBytes": 2310764,
+            "sha256": "9c232b555141f2bf21cb200e9fb9758cbad31e5c5754b7bebe02d143c5790f11",
+            "version": 3
+          }
+        },
+        "de": {
+          "android": {
+            "id": "voices_de_laponie",
+            "path": "packs/android/voices_de_laponie.zip",
+            "sizeBytes": 1282726,
+            "sha256": "33c48df84624d8f195fabc7c279e07895f7871be821a41980444ba50425d152c",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_de_laponie",
+            "path": "packs/ios/voices_de_laponie.zip",
+            "sizeBytes": 2468471,
+            "sha256": "7164748e6481fc978671443cfed2f9c825defcb25db961bad97178c4c9edfde5",
+            "version": 3
+          }
+        },
+        "nl": {
+          "android": {
+            "id": "voices_nl_laponie",
+            "path": "packs/android/voices_nl_laponie.zip",
+            "sizeBytes": 1225625,
+            "sha256": "a4ab0a889eb0baaeec4639d3834a6aa07803c68bc4b640ca9d36405002b01885",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_nl_laponie",
+            "path": "packs/ios/voices_nl_laponie.zip",
+            "sizeBytes": 2378811,
+            "sha256": "9626fbe110ed09c4b14aa7670de7d261e1dd267a73b318e7e76cb2e56d935af4",
+            "version": 3
+          }
+        },
+        "it": {
+          "android": {
+            "id": "voices_it_laponie",
+            "path": "packs/android/voices_it_laponie.zip",
+            "sizeBytes": 1302259,
+            "sha256": "8315ec4db946d120e9309c5bb64c83aeff0a0ddd31bde9fa824384445f54b71e",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_it_laponie",
+            "path": "packs/ios/voices_it_laponie.zip",
+            "sizeBytes": 2549979,
+            "sha256": "69a74887170eca8447dea342fc521c30f7ee2bfbb1e02f9257942c2d796fc688",
+            "version": 3
+          }
+        },
+        "ja": {
+          "android": {
+            "id": "voices_ja_laponie",
+            "path": "packs/android/voices_ja_laponie.zip",
+            "sizeBytes": 1400162,
+            "sha256": "785188ac733b01b9cfda2ad0a870a39daefe19fb7d1593ec3f19f7b5fc53075b",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_ja_laponie",
+            "path": "packs/ios/voices_ja_laponie.zip",
+            "sizeBytes": 2722411,
+            "sha256": "5979eb48945f5e2982a85a4c74fa43420d7b9fdba59525784bc7c0f71b566b6c",
+            "version": 3
+          }
+        },
+        "yue": {
+          "android": {
+            "id": "voices_yue_laponie",
+            "path": "packs/android/voices_yue_laponie.zip",
+            "sizeBytes": 1470820,
+            "sha256": "fc3a01d83100e984a0f9ffa07f2b13328ace9f904a3b76f734f56fd7f4095ec7",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_yue_laponie",
+            "path": "packs/ios/voices_yue_laponie.zip",
+            "sizeBytes": 2843809,
+            "sha256": "2f94190138bee4e9e0fd4c58ff213fef73e60d445caf821d404a478717b83eee",
+            "version": 3
+          }
+        },
+        "zh": {
+          "android": {
+            "id": "voices_zh_laponie",
+            "path": "packs/android/voices_zh_laponie.zip",
+            "sizeBytes": 1302035,
+            "sha256": "3fc60d7c3fbe97340cbf303b07c9234867f03a6d42fe601a16039914332509f4",
+            "version": 3
+          },
+          "ios": {
+            "id": "voices_zh_laponie",
+            "path": "packs/ios/voices_zh_laponie.zip",
+            "sizeBytes": 2523503,
+            "sha256": "e39e7f12ddbfa828c3bd8b1e1ab59d9242a13ede3c483ca050db78608411be1f",
+            "version": 3
           }
         }
       }
